@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-14T18:59:13.874Z",
+  "updated": "2026-11-14T23:46:40.583Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress might sneakily use lame duck to deeply intertwine the U.S. and Israeli militaries",
-    "dek": "Lawmakers from both sides of the aisle are quietly advancing legislation that would bind American and Israeli military operations with little public debate or oversight.",
+    "headline": "Congress eyes lame duck session to deepen U.S.-Israeli military ties without public debate",
+    "dek": "Lawmakers from both parties may quietly use the lame duck session to institutionally bind U.S. and Israeli militaries together, bypassing transparent legislative process.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -22,28 +22,28 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The Hegseth vote was Jeffries's first big test. He failed.",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 3,
-      "category": "corruption",
-      "headline": "Incoming House Democrat Brian Poindexter under investigation for sexual harassment",
+      "headline": "Incoming House Democrat under investigation for sexual harassment before even taking office",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
+      "id": 3,
+      "category": "betrayal",
+      "headline": "Senate religious freedom bill may covertly protect land sales for Israeli settlements",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
+    },
+    {
       "id": 4,
       "category": "betrayal",
-      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
+      "headline": "House Minority Leader Jeffries failed his first major test with the Hegseth confirmation vote",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
-      "category": "corruption",
-      "headline": "Members of Georgia's election board have been coordinating with Cleta Mitchell's network",
+      "category": "betrayal",
+      "headline": "Georgia election board members coordinated with partisan network, raising integrity concerns",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
