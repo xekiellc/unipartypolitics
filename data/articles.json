@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-14T13:17:29.823Z",
+  "updated": "2026-11-14T18:59:13.874Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress might sneakily use lame duck to deeply intertwine the U.S. and Israeli militaries",
-    "dek": "Lawmakers from both parties are quietly pushing legislation that would bind American and Israeli military operations together with little public debate or oversight.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "dek": "Lawmakers from both sides of the aisle are quietly advancing legislation that would bind American and Israeli military operations with little public debate or oversight.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
@@ -22,13 +22,13 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
+      "headline": "The Hegseth vote was Jeffries's first big test. He failed.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 3,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Incoming House Democrat Brian Poindexter under investigation for sexual harassment",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
@@ -36,13 +36,13 @@
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "The Hegseth vote was Jeffries's first big test. He failed.",
+      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Members of Georgia's election board have been coordinating with Cleta Mitchell's network",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
