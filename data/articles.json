@@ -1,44 +1,44 @@
 {
-  "updated": "2026-11-15T13:45:39.710Z",
+  "updated": "2026-11-15T19:39:14.577Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress might sneakily use lame duck to deeply intertwine the U.S. and Israeli militaries",
-    "dek": "Lawmakers from both parties are quietly pushing legislation that would bind American and Israeli military operations together with little public debate or oversight.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "dek": "With little debate or public scrutiny, lawmakers from both parties are quietly advancing measures that would bind American and Israeli military operations together in ways voters never approved.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Ethics watchdog urges investigation into top health official over hormone therapy conflict of interest",
+      "headline": "The Hegseth vote was Jeffries's first big test. He failed.",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Senate religious freedom bill may secretly protect land sales for Israeli settlements",
+      "headline": "Ethics watchdog urges investigation into top health official, alleging conflict of interest over hormone therapy policy",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Incoming House Democrat Brian Poindexter under investigation for sexual harassment",
+      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "The Hegseth vote was Jeffries's first big test — he failed",
+      "headline": "Members of Georgia's election board have been coordinating with Cleta Mitchell's network",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
