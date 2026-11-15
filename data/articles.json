@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-14T23:46:40.583Z",
+  "updated": "2026-11-15T05:51:08.044Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress eyes lame duck session to deepen U.S.-Israeli military ties without public debate",
-    "dek": "Lawmakers from both parties may quietly use the lame duck session to institutionally bind U.S. and Israeli militaries together, bypassing transparent legislative process.",
+    "headline": "Congress might sneakily use lame duck to deeply intertwine the U.S. and Israeli militaries",
+    "dek": "Lawmakers from both parties are quietly pushing legislation that would bind American and Israeli military structures together without public debate or accountability.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -15,35 +15,35 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Ethics watchdog urges investigation into top health official over hormone therapy conflict of interest",
+      "headline": "The Hegseth vote was Jeffries's first big test. He failed.",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Incoming House Democrat under investigation for sexual harassment before even taking office",
+      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Senate religious freedom bill may covertly protect land sales for Israeli settlements",
+      "headline": "Ethics watchdog urges investigation into top health official, alleging conflict of interest over hormone therapy policy",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "House Minority Leader Jeffries failed his first major test with the Hegseth confirmation vote",
+      "headline": "Incoming House Democrat Brian Poindexter is under investigation for sexual harassment",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 5,
       "category": "betrayal",
-      "headline": "Georgia election board members coordinated with partisan network, raising integrity concerns",
+      "headline": "Members of Georgia's election board have been coordinating with Cleta Mitchell's network",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
