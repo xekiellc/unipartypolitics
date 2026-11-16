@@ -1,42 +1,42 @@
 {
-  "updated": "2026-11-15T23:52:32.665Z",
+  "updated": "2026-11-16T05:51:03.478Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress eyes lame duck session to deeply intertwine U.S. and Israeli militaries",
-    "dek": "With little public debate, lawmakers from both parties may use the post-election window to lock in sweeping military entanglements with no accountability.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "headline": "Congress might sneakily use lame duck to deeply intertwine the U.S. and Israeli militaries",
+    "dek": "Lawmakers from both parties are quietly pushing legislation that would bind American and Israeli military operations together, bypassing public debate and congressional scrutiny.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "The Hegseth Vote Was Jeffries's First Big Test. He Failed.",
+      "headline": "Ethics watchdog urges investigation into top health official over hormone therapy conflict of interest",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Senate Religious Freedom Bill May Secretly Protect Israeli Settlement Land Sales",
+      "headline": "The Hegseth vote was Jeffries's first big test. He failed.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Ethics Watchdog Urges Investigation Into Top Health Official Over Hormone Therapy Conflict of Interest",
+      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://theintercept.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Georgia Election Board Members Caught Coordinating With Partisan Political Network",
+      "headline": "Members of Georgia's Election Board have been coordinating with Cleta Mitchell's network",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
