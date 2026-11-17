@@ -1,51 +1,51 @@
 {
-  "updated": "2026-11-16T15:23:34.299Z",
+  "updated": "2026-11-17T00:05:48.527Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress might sneakily use lame duck to deeply intertwine the U.S. and Israeli militaries",
-    "dek": "Lawmakers from both parties are quietly pushing legislation during the lame duck session that would forge unprecedented military ties without full public debate or accountability.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
-    "source": "The Intercept"
+    "headline": "Chicago Is $55 Billion in Debt With No End in Sight",
+    "dek": "Decades of bipartisan fiscal mismanagement by both Democratic and Republican administrations have pushed Chicago to the brink, threatening basic city services for residents.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
+    "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Corporations are using Trump's tariff refunds on bonuses rather than reimbursing consumers",
+      "headline": "Corporations Pocket Trump's Tariff Refunds as Bonuses Instead of Reimbursing Consumers",
       "meta": "Economics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Chicago is $55 billion in debt, with no end in sight — a threat to city services",
-      "meta": "Local Government · today",
+      "headline": "Three Financial Sins That Left Chicago $55 Billion in Debt — and Counting",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Three of the financial sins that left Chicago $55 billion in debt — and counting",
-      "meta": "Local Government · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "Trump Nominates White House Aide to Head Watchdog Agency Meant to Be Independent",
+      "meta": "Accountability · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Will Senate religious freedom bill actually protect land sales for Israeli settlements?",
-      "meta": "Congress · today",
+      "headline": "Democrats' Bright Future Dims When They Actually Have to Face Voters",
+      "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
       "category": "betrayal",
-      "headline": "The future is bright for Democrats, as long as they don't have to interact with the public",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "headline": "Air System Meltdown Puts Congress on Defense After Years of Infrastructure Neglect",
+      "meta": "Infrastructure · today",
+      "url": "https://rss.politico.com"
     }
   ],
   "stats": {
