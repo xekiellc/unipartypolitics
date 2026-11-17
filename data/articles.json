@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-17T00:05:48.527Z",
+  "updated": "2026-11-17T10:27:03.702Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Chicago Is $55 Billion in Debt With No End in Sight",
-    "dek": "Decades of bipartisan fiscal mismanagement by both Democratic and Republican administrations have pushed Chicago to the brink, threatening basic city services for residents.",
+    "dek": "Decades of bipartisan financial mismanagement by both Democratic and Republican administrations have pushed Chicago to the fiscal brink, threatening basic city services for residents.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -14,38 +14,38 @@
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
-      "headline": "Corporations Pocket Trump's Tariff Refunds as Bonuses Instead of Reimbursing Consumers",
+      "category": "corporate capture",
+      "headline": "Corporations Pocket Trump's Tariff Refunds as Bonuses Instead of Passing Savings to Consumers",
       "meta": "Economics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Three Financial Sins That Left Chicago $55 Billion in Debt — and Counting",
+      "category": "systemic failure",
+      "headline": "Three Financial Sins That Left Chicago $55 Billion in Debt and Counting",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "Trump Nominates White House Aide to Head Watchdog Agency Meant to Be Independent",
-      "meta": "Accountability · today",
+      "category": "accountability",
+      "headline": "Trump Nominates White House Aide to Head Watchdog Agency in Move Democrats Feared",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Democrats' Bright Future Dims When They Actually Have to Face Voters",
-      "meta": "Politics · today",
+      "category": "civil liberties",
+      "headline": "ICE Shot Pepper Spray Into a Car During Traffic Stop Then Broke a Detainee's Collarbone",
+      "meta": "Immigration · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
-      "category": "betrayal",
-      "headline": "Air System Meltdown Puts Congress on Defense After Years of Infrastructure Neglect",
-      "meta": "Infrastructure · today",
-      "url": "https://rss.politico.com"
+      "category": "transparency",
+      "headline": "The Intercept Sues U.S. Military Over Iran Casualty Tally and Blacklist of Journalists",
+      "meta": "National Security · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
