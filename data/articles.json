@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-17T10:27:03.702Z",
+  "updated": "2026-11-17T20:41:24.836Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Chicago Is $55 Billion in Debt With No End in Sight",
-    "dek": "Decades of bipartisan financial mismanagement by both Democratic and Republican administrations have pushed Chicago to the fiscal brink, threatening basic city services for residents.",
+    "headline": "Corporations pocket Trump's tariff refunds as bonuses instead of passing savings to consumers",
+    "dek": "Companies from both red and blue industries are exploiting tariff relief meant to ease consumer prices, pocketing billions in executive bonuses while shoppers continue paying inflated costs.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -14,37 +14,30 @@
   "articles": [
     {
       "id": 1,
-      "category": "corporate capture",
-      "headline": "Corporations Pocket Trump's Tariff Refunds as Bonuses Instead of Passing Savings to Consumers",
-      "meta": "Economics · today",
+      "category": "betrayal",
+      "headline": "Federal women's prison became a 'rape club' — and abuse continued after officials shut it down",
+      "meta": "Criminal Justice · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "systemic failure",
-      "headline": "Three Financial Sins That Left Chicago $55 Billion in Debt and Counting",
+      "category": "betrayal",
+      "headline": "Democrats in Washington move to ban data centers on public lands",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "accountability",
-      "headline": "Trump Nominates White House Aide to Head Watchdog Agency in Move Democrats Feared",
+      "category": "betrayal",
+      "headline": "The future is bright for Democrats — as long as they don't have to interact with the public",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 4,
-      "category": "civil liberties",
-      "headline": "ICE Shot Pepper Spray Into a Car During Traffic Stop Then Broke a Detainee's Collarbone",
-      "meta": "Immigration · today",
       "url": "https://theintercept.com"
     },
     {
-      "id": 5,
-      "category": "transparency",
-      "headline": "The Intercept Sues U.S. Military Over Iran Casualty Tally and Blacklist of Journalists",
-      "meta": "National Security · today",
+      "id": 4,
+      "category": "betrayal",
+      "headline": "ICE shot pepper spray into a car during a traffic stop, then broke a detainee's collarbone",
+      "meta": "Civil Rights · today",
       "url": "https://theintercept.com"
     }
   ],
