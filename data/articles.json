@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-17T20:41:24.836Z",
+  "updated": "2026-11-18T03:30:27.710Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Corporations pocket Trump's tariff refunds as bonuses instead of passing savings to consumers",
-    "dek": "Companies from both red and blue industries are exploiting tariff relief meant to ease consumer prices, pocketing billions in executive bonuses while shoppers continue paying inflated costs.",
+    "headline": "Corporations pocket Trump tariff refunds as bonuses while consumers get nothing",
+    "dek": "Companies received billions in tariff relief but are rewarding executives and shareholders instead of passing savings to American consumers — with neither party moving to stop it.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -16,29 +16,29 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Federal women's prison became a 'rape club' — and abuse continued after officials shut it down",
-      "meta": "Criminal Justice · today",
+      "meta": "Justice · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Democrats in Washington move to ban data centers on public lands",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "House Ethics Committee finally responds to calls for sexual misconduct rules changes",
+      "meta": "Congress · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "The future is bright for Democrats — as long as they don't have to interact with the public",
-      "meta": "Politics · today",
+      "headline": "Inside the Trump administration's war on the International Criminal Court",
+      "meta": "Foreign Policy · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "ICE shot pepper spray into a car during a traffic stop, then broke a detainee's collarbone",
-      "meta": "Civil Rights · today",
-      "url": "https://theintercept.com"
+      "headline": "Roller coaster riders suffered brain injuries — then regulators blamed the victims",
+      "meta": "Accountability · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
