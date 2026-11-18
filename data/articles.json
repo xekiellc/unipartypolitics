@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-18T03:30:27.710Z",
+  "updated": "2026-11-18T12:51:19.674Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Corporations pocket Trump tariff refunds as bonuses while consumers get nothing",
-    "dek": "Companies received billions in tariff relief but are rewarding executives and shareholders instead of passing savings to American consumers — with neither party moving to stop it.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
+    "headline": "Bipartisan Senate duo urges 'immediate' White House action on AI-enabled cyber threats",
+    "dek": "Republican and Democrat senators push White House on AI cyber policy, raising questions about unchecked expansion of surveillance and military AI powers with little public debate.",
+    "votes_r": 1,
+    "votes_d": 1,
+    "votes_yes": 2,
     "votes_no": 0,
-    "source": "ProPublica"
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Federal women's prison became a 'rape club' — and abuse continued after officials shut it down",
-      "meta": "Justice · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "meta": "National Security · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "House Ethics Committee finally responds to calls for sexual misconduct rules changes",
-      "meta": "Congress · today",
-      "url": "https://rss.politico.com"
+      "headline": "A Federal Women's Prison Became a 'Rape Club.' After Officials Shut It Down, Rampant Abuse Continued Elsewhere.",
+      "meta": "Accountability · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Inside the Trump administration's war on the International Criminal Court",
-      "meta": "Foreign Policy · today",
-      "url": "https://theintercept.com"
+      "headline": "US to Reach $41T Debt Limit in February or March, Forecasters Predict",
+      "meta": "Fiscal Policy · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Roller coaster riders suffered brain injuries — then regulators blamed the victims",
-      "meta": "Accountability · today",
+      "headline": "They Suffered Brain Injuries After Riding a Six Flags Roller Coaster. Regulators Pinned the Blame on Them.",
+      "meta": "Regulatory Failure · today",
       "url": "https://feeds.propublica.org"
     }
   ],
