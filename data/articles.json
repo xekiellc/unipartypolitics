@@ -1,51 +1,51 @@
 {
-  "updated": "2026-11-19T03:02:49.312Z",
+  "updated": "2026-11-19T12:42:28.255Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Federal women's prison abuse ignored across administrations",
-    "dek": "Rampant sexual abuse at federal women's prisons continued under both Republican and Democrat administrations as officials repeatedly failed to act.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "headline": "Congress passes surveillance bill with bipartisan support",
+    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
-      "headline": "Chicago City Council orders independent finance review amid intensifying scrutiny",
+      "category": "corruption",
+      "headline": "The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Trump intel pick calls $1 million bribe for a pardon a 'complicated legal question'",
+      "category": "transparency",
+      "headline": "We're Publishing the Tariff Refunds the Government Has Refused to Disclose",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "When the U.S. Military implemented AI, civilian deaths rose",
+      "category": "accountability",
+      "headline": "Chicago's City Council Orders Independent Review of Finances as Scrutiny Intensifies",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Chris Van Hollen's evolution on Israel and Palestine",
+      "category": "corruption",
+      "headline": "Trump Intel Pick Calls $1 Million Bribe for a Pardon a 'Complicated Legal Question'",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
       "category": "betrayal",
-      "headline": "Wes Moore cautions Democrats against shutting down government over Iran war funding",
+      "headline": "Chris Van Hollen's Evolution on Israel and Palestine",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
