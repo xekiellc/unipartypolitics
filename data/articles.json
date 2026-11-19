@@ -1,51 +1,51 @@
 {
-  "updated": "2026-11-18T21:45:22.060Z",
+  "updated": "2026-11-19T03:02:49.312Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "dek": "A bipartisan failure of oversight as both parties allowed unchecked AI deployment in military operations, with deadly consequences for civilians.",
-    "votes_r": 38,
-    "votes_d": 41,
-    "votes_yes": 79,
-    "votes_no": 18,
-    "source": "The Intercept"
+    "headline": "Federal women's prison abuse ignored across administrations",
+    "dek": "Rampant sexual abuse at federal women's prisons continued under both Republican and Democrat administrations as officials repeatedly failed to act.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
+    "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "A Federal Women's Prison Became a 'Rape Club.' After Officials Shut It Down, Rampant Abuse Continued Elsewhere.",
-      "meta": "Justice · today",
+      "headline": "Chicago City Council orders independent finance review amid intensifying scrutiny",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "They Were Just Admitted to the Bar. Now They're Federal Prosecutors. Meet Trump's New DOJ.",
+      "headline": "Trump intel pick calls $1 million bribe for a pardon a 'complicated legal question'",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://theintercept.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "They Suffered Brain Injuries After Riding a Six Flags Roller Coaster. Regulators Pinned the Blame on Them.",
-      "meta": "Accountability · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "When the U.S. Military implemented AI, civilian deaths rose",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Greg Abbott Tried to Destroy Muslim Group By Calling Them Terrorists. Texas Voters Balked.",
-      "meta": "Civil Liberties · today",
+      "headline": "Chris Van Hollen's evolution on Israel and Palestine",
+      "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
       "category": "betrayal",
-      "headline": "Inside the Trump Administration's War on the International Criminal Court",
-      "meta": "Foreign Policy · today",
-      "url": "https://theintercept.com"
+      "headline": "Wes Moore cautions Democrats against shutting down government over Iran war funding",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     }
   ],
   "stats": {
