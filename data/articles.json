@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-02T17:30:10.580Z",
+  "updated": "2026-12-02T18:45:28.612Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House Passes BAAJA as Bipartisan Majority Expands ICE Detention Powers",
-    "dek": "Democrats and Republicans united to pass legislation critics warn will make it harder to challenge ICE detention centers, overriding progressive objections.",
+    "headline": "House passes BAAJA with bipartisan support despite ICE detention concerns",
+    "dek": "Progressive Democrats warned the bill would expand ICE detention powers, yet enough members crossed lines to push it through with Republican backing.",
     "votes_r": 210,
     "votes_d": 14,
     "votes_yes": 224,
-    "votes_no": 193,
+    "votes_no": 190,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Democratic Voters Demanded Change. They Got Chuck Schumer.",
+      "headline": "Democratic voters demanded change. They got Chuck Schumer instead.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "Kratom Lobbyists Push Back as Coroners Link Substance to Deaths",
+      "headline": "Kratom lobbyists pressure coroners to walk back cause-of-death findings",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "oversight",
-      "headline": "Private Schools Collecting Taxpayer Dollars Are Booming With Little Accountability",
+      "headline": "Senate passes Epstein file release bill — years after victims demanded answers",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Republicans Push Anti-Protest Buffer Zone Bill Over Free Speech Objections",
+      "headline": "Private schools cashing taxpayer checks while evading public accountability",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 5,
-      "category": "oversight",
-      "headline": "U.S. Military Seeks to Upgrade Ecuador Air Base Despite Atrocity Allegations",
+      "category": "corruption",
+      "headline": "U.S. military seeks to upgrade Ecuador air base despite atrocity allegations",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     }
