@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-02T18:45:28.612Z",
+  "updated": "2026-12-02T20:47:06.318Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House passes BAAJA with bipartisan support despite ICE detention concerns",
-    "dek": "Progressive Democrats warned the bill would expand ICE detention powers, yet enough members crossed lines to push it through with Republican backing.",
-    "votes_r": 210,
-    "votes_d": 14,
-    "votes_yes": 224,
-    "votes_no": 190,
+    "headline": "The House Passed BAAJA: Progressives Warn It Will Get Harder to Stop ICE Detention Centers",
+    "dek": "Democratic leaders joined Republicans in passing legislation critics say will entrench mass detention infrastructure with little accountability.",
+    "votes_r": 200,
+    "votes_d": 45,
+    "votes_yes": 245,
+    "votes_no": 180,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Democratic voters demanded change. They got Chuck Schumer instead.",
+      "headline": "Democratic Voters Said They Wanted Change. They're Getting Chuck Schumer.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "Kratom lobbyists pressure coroners to walk back cause-of-death findings",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 3,
-      "category": "oversight",
-      "headline": "Senate passes Epstein file release bill — years after victims demanded answers",
+      "headline": "GOP Leaders Mull Tougher Stock-Trading Bill — But Only After Years of Profiting",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
+      "id": 3,
+      "category": "corruption",
+      "headline": "Kratom Lobbyists Are Telling Coroners They're Wrong About Cause of Death",
+      "meta": "Lobbying · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
       "id": 4,
       "category": "betrayal",
-      "headline": "Private schools cashing taxpayer checks while evading public accountability",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "Republicans Ram Anti-Protest Buffer Zone Bill Through Committee Despite Free Speech Objections",
+      "meta": "Civil Liberties · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 5,
       "category": "corruption",
-      "headline": "U.S. military seeks to upgrade Ecuador air base despite atrocity allegations",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "headline": "Private Schools Collecting Taxpayer Dollars Are Booming With Little Oversight",
+      "meta": "Education · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
