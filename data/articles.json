@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-03T02:45:30.057Z",
+  "updated": "2026-12-03T04:46:48.034Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House passes BAAJA as Democrats and Republicans unite to expand ICE detention",
-    "dek": "Progressive lawmakers warn the bipartisan bill will make it harder to challenge ICE detention centers, with members of both parties ignoring civil liberties concerns.",
-    "votes_r": 210,
-    "votes_d": 48,
-    "votes_yes": 258,
-    "votes_no": 162,
+    "dek": "Progressive lawmakers warned the bipartisan bill would make it harder to challenge ICE detention centers, but it passed with cross-party support anyway.",
+    "votes_r": 200,
+    "votes_d": 45,
+    "votes_yes": 245,
+    "votes_no": 180,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Democratic voters demanded change. They got Chuck Schumer instead.",
+      "headline": "Democratic voters demanded change. They got Chuck Schumer.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "Kratom lobbyists pressure coroners to walk back cause-of-death findings",
+      "headline": "Kratom lobbyists fight coroner findings linking substance to deaths",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "Republicans push anti-protest buffer zone bill despite free speech objections from their own members",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 4,
-      "category": "corruption",
-      "headline": "Private schools cashing in on taxpayer dollars are booming across the country",
+      "category": "scandal",
+      "headline": "Trump Jr.'s wedding benefactor tied to Russian security services",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
-      "id": 5,
+      "id": 4,
       "category": "betrayal",
-      "headline": "Trump called Chuck Schumer to offer congratulations as bipartisan dealmaking quietly continues",
+      "headline": "Republicans push anti-protest buffer zone bill despite free speech objections",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
+    },
+    {
+      "id": 5,
+      "category": "corruption",
+      "headline": "Private schools collect taxpayer dollars as voucher programs boom nationwide",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
