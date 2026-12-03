@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-03T00:47:09.001Z",
+  "updated": "2026-12-03T02:45:30.057Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House passes BAAJA as Democrats and Republicans unite to expand ICE detention",
-    "dek": "Progressive Democrats warned the bill would make it harder to stop ICE detention centers, yet enough members of both parties pushed it through anyway.",
-    "votes_r": 200,
-    "votes_d": 15,
-    "votes_yes": 215,
-    "votes_no": 210,
+    "dek": "Progressive lawmakers warn the bipartisan bill will make it harder to challenge ICE detention centers, with members of both parties ignoring civil liberties concerns.",
+    "votes_r": 210,
+    "votes_d": 48,
+    "votes_yes": 258,
+    "votes_no": 162,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Democratic voters demanded change. Chuck Schumer is what they got.",
+      "headline": "Democratic voters demanded change. They got Chuck Schumer instead.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "Kratom lobbyists work to override coroners who link the drug to deaths",
+      "headline": "Kratom lobbyists pressure coroners to walk back cause-of-death findings",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "GOP mulls stock-trading bill — but only after years of profiting from the status quo",
+      "headline": "Republicans push anti-protest buffer zone bill despite free speech objections from their own members",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
     },
     {
       "id": 4,
@@ -43,7 +43,7 @@
     {
       "id": 5,
       "category": "betrayal",
-      "headline": "Trump called Schumer to offer congratulations as bipartisan détente deepens",
+      "headline": "Trump called Chuck Schumer to offer congratulations as bipartisan dealmaking quietly continues",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     }
