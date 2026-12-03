@@ -1,50 +1,43 @@
 {
-  "updated": "2026-12-03T18:45:29.231Z",
+  "updated": "2026-12-03T20:46:56.834Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
-    "dek": "Top Senate and House Democrats publicly oppose military action against Iran yet repeatedly block efforts to cut off funding, exposing the gap between rhetoric and action on both sides of the aisle.",
+    "headline": "Schumer and Jeffries claim they oppose the Iran war — but refuse to defund it",
+    "dek": "Top Senate and House Democrats publicly denounce military action against Iran while repeatedly blocking measures that would actually cut off funding for it.",
     "votes_r": 0,
-    "votes_d": 0,
+    "votes_d": 48,
     "votes_yes": 0,
-    "votes_no": 0,
+    "votes_no": 48,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Republicans Ram Anti-Protest 'Buffer Zone' Bill Through Committee Despite Free Speech Objections",
+      "headline": "Republicans ram anti-protest buffer zone bill through committee despite free speech objections",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
-      "category": "corruption",
-      "headline": "Private Schools Collecting Taxpayer Dollars Are Booming — With Bipartisan Blessing",
-      "meta": "Education · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 3,
-      "category": "oversight",
-      "headline": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
-      "meta": "Foreign Policy · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 4,
-      "category": "accountability",
-      "headline": "Senators Demand Investigation Into Trump Administration's Diminished Oversight of Campus Sexual Assaults",
+      "category": "betrayal",
+      "headline": "Private schools collecting taxpayer dollars are booming — here's what to know",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
-      "id": 5,
-      "category": "corruption",
-      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-      "meta": "Immigration · today",
+      "id": 3,
+      "category": "betrayal",
+      "headline": "U.S. military wants to upgrade Ecuador air base despite atrocity allegations",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "Senators demand investigation into Trump administration's diminished oversight of campus sexual assaults",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
   ],
