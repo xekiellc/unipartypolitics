@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T12:48:03.135Z",
+  "updated": "2026-12-03T14:45:28.434Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Schumer and Jeffries claim they oppose the Iran war — but refuse to defund it",
-    "dek": "Top Senate and House Democratic leaders publicly oppose military action against Iran yet repeatedly block efforts to cut off funding, exposing the gap between rhetoric and accountability on both sides of the aisle.",
+    "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
+    "dek": "Top Senate and House Democratic leaders publicly oppose military action against Iran yet won't use Congress's core power of the purse to stop it, exposing a bipartisan pattern of endless war authorization.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,35 +15,35 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Republicans ram anti-protest buffer zone bill through committee despite free speech objections",
+      "headline": "Republicans Ram Anti-Protest 'Buffer Zone' Bill Through Committee Despite Free Speech Objections",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "Private schools collecting taxpayer dollars are booming — here's what to know",
+      "headline": "Private Schools Collecting Taxpayer Dollars Are Booming — With Little Accountability",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "oversight",
-      "headline": "Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
+      "headline": "Senators Demand Investigation Into Trump Administration's Gutting of Campus Sexual Assault Oversight",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "scandal",
-      "headline": "Tim Scott's approach to Nvidia scandal rankles fellow Republicans",
+      "category": "conflicts",
+      "headline": "Tim Scott's Approach to Nvidia Scandal Rankles Fellow Republicans",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 5,
-      "category": "accountability",
-      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers — many disappeared",
+      "category": "corruption",
+      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
