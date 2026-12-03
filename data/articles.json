@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-03T10:45:29.092Z",
+  "updated": "2026-12-03T12:48:03.135Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House passes BAAJA with bipartisan support despite civil liberties warnings",
-    "dek": "Progressives warn the bill expands ICE detention power, yet enough Democrats joined Republicans to push it through with minimal resistance.",
-    "votes_r": 198,
-    "votes_d": 22,
-    "votes_yes": 220,
-    "votes_no": 201,
+    "headline": "Schumer and Jeffries claim they oppose the Iran war — but refuse to defund it",
+    "dek": "Top Senate and House Democratic leaders publicly oppose military action against Iran yet repeatedly block efforts to cut off funding, exposing the gap between rhetoric and accountability on both sides of the aisle.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Private schools collecting taxpayer dollars are booming — with both parties' blessing",
-      "meta": "Education · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "Republicans ram anti-protest buffer zone bill through committee despite free speech objections",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "Tim Scott's handling of Nvidia scandal draws rare Republican criticism from within",
+      "headline": "Private schools collecting taxpayer dollars are booming — here's what to know",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "oversight",
-      "headline": "U.S. military quietly moves to upgrade Ecuador air base despite atrocity allegations",
-      "meta": "Defense · today",
-      "url": "https://theintercept.com"
+      "headline": "Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Senators demand investigation into Trump administration's gutting of campus sexual assault oversight",
-      "meta": "Education · today",
-      "url": "https://feeds.propublica.org"
+      "category": "scandal",
+      "headline": "Tim Scott's approach to Nvidia scandal rankles fellow Republicans",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 5,
-      "category": "corruption",
-      "headline": "Republicans push anti-protest buffer zone bill through committee over free speech objections",
-      "meta": "Civil Liberties · today",
-      "url": "https://theintercept.com"
+      "category": "accountability",
+      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers — many disappeared",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
