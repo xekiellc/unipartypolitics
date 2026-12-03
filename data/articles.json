@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03T06:45:29.155Z",
+  "updated": "2026-12-03T08:47:14.541Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House passes BAAJA with bipartisan support, expanding ICE detention",
-    "dek": "Progressives and civil libertarians warn the bill makes it harder to challenge ICE detention centers, yet it passed with cross-party backing.",
-    "votes_r": 210,
-    "votes_d": 28,
-    "votes_yes": 238,
-    "votes_no": 180,
+    "headline": "House passes BAAJA as Democrats and Republicans unite to expand ICE detention",
+    "dek": "Progressives warn the bipartisan bill will make it nearly impossible to block new ICE detention centers, with members of both parties backing the measure.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
@@ -21,29 +21,29 @@
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Private schools rake in taxpayer dollars as voucher programs boom nationwide",
+      "category": "negligence",
+      "headline": "Republicans push anti-protest buffer zone bill despite free speech objections",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://theintercept.com"
     },
     {
       "id": 3,
       "category": "scandal",
-      "headline": "Tim Scott's handling of Nvidia scandal rankles fellow Republicans",
+      "headline": "Tim Scott's handling of Nvidia scandal draws fire from fellow Republicans",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "civil liberties",
-      "headline": "Republicans ram anti-protest buffer zone bill through committee over free speech objections",
+      "category": "betrayal",
+      "headline": "Private schools collecting taxpayer dollars are booming across the country",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 5,
-      "category": "oversight",
-      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention — many disappeared",
+      "category": "corruption",
+      "headline": "ICE ships thousands of Minnesota immigrants to out-of-state detention, many vanish",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
