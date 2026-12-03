@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-03T04:46:48.034Z",
+  "updated": "2026-12-03T06:45:29.155Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House passes BAAJA as Democrats and Republicans unite to expand ICE detention",
-    "dek": "Progressive lawmakers warned the bipartisan bill would make it harder to challenge ICE detention centers, but it passed with cross-party support anyway.",
-    "votes_r": 200,
-    "votes_d": 45,
-    "votes_yes": 245,
+    "headline": "House passes BAAJA with bipartisan support, expanding ICE detention",
+    "dek": "Progressives and civil libertarians warn the bill makes it harder to challenge ICE detention centers, yet it passed with cross-party backing.",
+    "votes_r": 210,
+    "votes_d": 28,
+    "votes_yes": 238,
     "votes_no": 180,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
-      "headline": "Democratic voters demanded change. They got Chuck Schumer.",
+      "category": "corruption",
+      "headline": "Kratom lobbyists pressure officials as coroners link substance to deaths",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "corruption",
-      "headline": "Kratom lobbyists fight coroner findings linking substance to deaths",
+      "category": "betrayal",
+      "headline": "Private schools rake in taxpayer dollars as voucher programs boom nationwide",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "scandal",
-      "headline": "Trump Jr.'s wedding benefactor tied to Russian security services",
+      "headline": "Tim Scott's handling of Nvidia scandal rankles fellow Republicans",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Republicans push anti-protest buffer zone bill despite free speech objections",
+      "category": "civil liberties",
+      "headline": "Republicans ram anti-protest buffer zone bill through committee over free speech objections",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
-      "category": "corruption",
-      "headline": "Private schools collect taxpayer dollars as voucher programs boom nationwide",
+      "category": "oversight",
+      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention — many disappeared",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
