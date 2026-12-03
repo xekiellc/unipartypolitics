@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-03T08:47:14.541Z",
+  "updated": "2026-12-03T10:45:29.092Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House passes BAAJA as Democrats and Republicans unite to expand ICE detention",
-    "dek": "Progressives warn the bipartisan bill will make it nearly impossible to block new ICE detention centers, with members of both parties backing the measure.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "House passes BAAJA with bipartisan support despite civil liberties warnings",
+    "dek": "Progressives warn the bill expands ICE detention power, yet enough Democrats joined Republicans to push it through with minimal resistance.",
+    "votes_r": 198,
+    "votes_d": 22,
+    "votes_yes": 220,
+    "votes_no": 201,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
-      "category": "corruption",
-      "headline": "Kratom lobbyists pressure officials as coroners link substance to deaths",
-      "meta": "Politics · today",
+      "category": "betrayal",
+      "headline": "Private schools collecting taxpayer dollars are booming — with both parties' blessing",
+      "meta": "Education · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "negligence",
-      "headline": "Republicans push anti-protest buffer zone bill despite free speech objections",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 3,
-      "category": "scandal",
-      "headline": "Tim Scott's handling of Nvidia scandal draws fire from fellow Republicans",
+      "category": "corruption",
+      "headline": "Tim Scott's handling of Nvidia scandal draws rare Republican criticism from within",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
+      "id": 3,
+      "category": "oversight",
+      "headline": "U.S. military quietly moves to upgrade Ecuador air base despite atrocity allegations",
+      "meta": "Defense · today",
+      "url": "https://theintercept.com"
+    },
+    {
       "id": 4,
       "category": "betrayal",
-      "headline": "Private schools collecting taxpayer dollars are booming across the country",
-      "meta": "Politics · today",
+      "headline": "Senators demand investigation into Trump administration's gutting of campus sexual assault oversight",
+      "meta": "Education · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 5,
       "category": "corruption",
-      "headline": "ICE ships thousands of Minnesota immigrants to out-of-state detention, many vanish",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "Republicans push anti-protest buffer zone bill through committee over free speech objections",
+      "meta": "Civil Liberties · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
