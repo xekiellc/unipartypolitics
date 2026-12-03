@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-02T20:47:06.318Z",
+  "updated": "2026-12-03T00:47:09.001Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "The House Passed BAAJA: Progressives Warn It Will Get Harder to Stop ICE Detention Centers",
-    "dek": "Democratic leaders joined Republicans in passing legislation critics say will entrench mass detention infrastructure with little accountability.",
+    "headline": "House passes BAAJA as Democrats and Republicans unite to expand ICE detention",
+    "dek": "Progressive Democrats warned the bill would make it harder to stop ICE detention centers, yet enough members of both parties pushed it through anyway.",
     "votes_r": 200,
-    "votes_d": 45,
-    "votes_yes": 245,
-    "votes_no": 180,
+    "votes_d": 15,
+    "votes_yes": 215,
+    "votes_no": 210,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Democratic Voters Said They Wanted Change. They're Getting Chuck Schumer.",
+      "headline": "Democratic voters demanded change. Chuck Schumer is what they got.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "corruption",
-      "headline": "GOP Leaders Mull Tougher Stock-Trading Bill — But Only After Years of Profiting",
+      "headline": "Kratom lobbyists work to override coroners who link the drug to deaths",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 3,
+      "category": "betrayal",
+      "headline": "GOP mulls stock-trading bill — but only after years of profiting from the status quo",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
-      "id": 3,
-      "category": "corruption",
-      "headline": "Kratom Lobbyists Are Telling Coroners They're Wrong About Cause of Death",
-      "meta": "Lobbying · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Republicans Ram Anti-Protest Buffer Zone Bill Through Committee Despite Free Speech Objections",
-      "meta": "Civil Liberties · today",
-      "url": "https://theintercept.com"
+      "category": "corruption",
+      "headline": "Private schools cashing in on taxpayer dollars are booming across the country",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 5,
-      "category": "corruption",
-      "headline": "Private Schools Collecting Taxpayer Dollars Are Booming With Little Oversight",
-      "meta": "Education · today",
-      "url": "https://feeds.propublica.org"
+      "category": "betrayal",
+      "headline": "Trump called Schumer to offer congratulations as bipartisan détente deepens",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     }
   ],
   "stats": {
