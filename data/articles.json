@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T12:47:18.357Z",
+  "updated": "2026-12-04T14:45:29.274Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Schumer and Jeffries claim they oppose Iran war — but refuse to defund it",
-    "dek": "Democratic leaders publicly oppose military escalation against Iran while quietly declining to use Congress's power of the purse to stop it.",
+    "dek": "Democratic leaders publicly oppose military action while declining to use Congress's most powerful tool to stop it, exposing the gap between rhetoric and action on both sides of the aisle.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,14 +15,14 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Trump Jr.-linked company didn't meet requirements for government money — it got paid anyway",
+      "headline": "Trump Jr.-linked company didn't meet requirements for government money — got paid anyway",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Private schools collecting taxpayer dollars are booming — both parties let it happen",
+      "headline": "Private schools collecting taxpayer dollars are booming under bipartisan voucher expansion",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
@@ -32,6 +32,20 @@
       "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers — many disappeared",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "What if gun control advocates are to blame for the failures of AR-15 bans?",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "Trump EEOC pick won't say if women can be fired for IUDs or IVF",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
