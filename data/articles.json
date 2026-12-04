@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T22:45:28.731Z",
+  "updated": "2026-12-04T00:46:17.468Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
-    "dek": "Top Senate and House Democrats publicly oppose military action against Iran yet repeatedly block efforts to strip funding, exposing the gap between rhetoric and action on both sides of the aisle.",
+    "dek": "Top Senate and House Democrats publicly oppose military action against Iran yet repeatedly block efforts to cut off funding, exposing the gap between rhetoric and action on both sides of the aisle.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -14,30 +14,30 @@
   "articles": [
     {
       "id": 1,
-      "category": "corruption",
+      "category": "betrayal",
       "headline": "Private Schools That Collect Taxpayer Dollars Are Booming. Here's What to Know.",
-      "meta": "Education · today",
+      "meta": "Education Policy · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "oversight",
-      "headline": "Senators Demand Investigation Into Trump Administration's Diminished Oversight of Campus Sexual Assaults",
-      "meta": "Politics · today",
+      "category": "betrayal",
+      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
+      "meta": "Immigration · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "military",
+      "category": "betrayal",
       "headline": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
       "meta": "Foreign Policy · today",
-      "url": "https://theintercept.com"
+      "url": "https://rss.theintercept.com"
     },
     {
       "id": 4,
-      "category": "immigration",
-      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-      "meta": "Immigration · today",
+      "category": "betrayal",
+      "headline": "Senators Demand Investigation Into Trump Administration's Diminished Oversight of Campus Sexual Assaults",
+      "meta": "Accountability · today",
       "url": "https://feeds.propublica.org"
     }
   ],
