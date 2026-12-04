@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T08:47:20.734Z",
+  "updated": "2026-12-04T12:47:18.357Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
-    "dek": "Top Senate and House Democrats publicly oppose military action against Iran yet quietly block any effort to cut off funding, exposing the gap between rhetoric and accountability on both sides of the aisle.",
+    "headline": "Schumer and Jeffries claim they oppose Iran war — but refuse to defund it",
+    "dek": "Democratic leaders publicly oppose military escalation against Iran while quietly declining to use Congress's power of the purse to stop it.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,28 +15,21 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Private Schools Collecting Taxpayer Dollars Are Booming With Little Accountability",
+      "headline": "Trump Jr.-linked company didn't meet requirements for government money — it got paid anyway",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
+      "headline": "Private schools collecting taxpayer dollars are booming — both parties let it happen",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Trump EEOC Pick Won't Say If Women Can Be Fired for IUDs or IVF",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "Senators Demand Investigation Into Trump Administration's Diminished Oversight of Campus Sexual Assaults",
+      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers — many disappeared",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
