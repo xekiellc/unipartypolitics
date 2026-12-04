@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T20:47:53.686Z",
+  "updated": "2026-12-04T22:45:28.270Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Schumer and Jeffries claim they oppose the Iran war — but refuse to defund it",
-    "dek": "Democratic leadership publicly opposes military escalation against Iran while repeatedly blocking funding cuts that would actually stop it.",
+    "dek": "Democratic leadership publicly opposes military escalation while continuing to fund it, exposing the gap between rhetoric and action on both sides of the aisle.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,14 +15,14 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "A Trump Jr.-linked company didn't meet requirements for government money. It got paid anyway.",
+      "headline": "A Donald Trump Jr.-linked company didn't meet requirements for government money. It got paid anyway.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "New GOP stock trading bill covers president, VP and Supreme Court — but Congress still exempt",
+      "headline": "Confusion reigns with dueling House GOP stock-trading bills",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
@@ -36,14 +36,7 @@
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Private schools collecting taxpayer dollars are booming as both parties expand voucher programs",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "House Ethics closes inquiry into Lance Gooden with no consequences",
+      "headline": "House Ethics closes inquiry into Lance Gooden",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     }
