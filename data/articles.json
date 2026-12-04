@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T14:45:29.274Z",
+  "updated": "2026-12-04T16:48:05.441Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Schumer and Jeffries claim they oppose Iran war — but refuse to defund it",
-    "dek": "Democratic leaders publicly oppose military action while declining to use Congress's most powerful tool to stop it, exposing the gap between rhetoric and action on both sides of the aisle.",
+    "dek": "Democratic leaders publicly oppose military escalation in Iran while blocking funding cuts that would actually stop it, exposing the gap between rhetoric and action on both sides of the aisle.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,37 +15,30 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Trump Jr.-linked company didn't meet requirements for government money — got paid anyway",
+      "headline": "Trump Jr.-linked company didn't meet requirements for government money — it got paid anyway",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Private schools collecting taxpayer dollars are booming under bipartisan voucher expansion",
+      "headline": "New GOP stock trading bill covers president, VP and Supreme Court — but will it have teeth?",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers — many disappeared",
+      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers. Many disappeared.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "What if gun control advocates are to blame for the failures of AR-15 bans?",
+      "headline": "Private schools collecting taxpayer dollars are booming while public accountability vanishes",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "Trump EEOC pick won't say if women can be fired for IUDs or IVF",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
