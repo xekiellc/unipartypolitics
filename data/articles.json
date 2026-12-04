@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T16:48:05.441Z",
+  "updated": "2026-12-04T18:45:27.720Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Schumer and Jeffries claim they oppose Iran war — but refuse to defund it",
-    "dek": "Democratic leaders publicly oppose military escalation in Iran while blocking funding cuts that would actually stop it, exposing the gap between rhetoric and action on both sides of the aisle.",
+    "headline": "Schumer and Jeffries claim they oppose the Iran war — but refuse to defund it",
+    "dek": "Democratic leadership publicly opposes military action while blocking the one vote that could stop it, exposing the gap between rhetoric and accountability.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,28 +15,35 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Trump Jr.-linked company didn't meet requirements for government money — it got paid anyway",
+      "headline": "Trump Jr.-linked company didn't meet requirements for government money. It got paid anyway.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "New GOP stock trading bill covers president, VP and Supreme Court — but will it have teeth?",
+      "headline": "New GOP stock trading bill covers president, VP and Supreme Court",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers. Many disappeared.",
+      "headline": "Private schools collecting taxpayer dollars are booming. Here's what to know.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Private schools collecting taxpayer dollars are booming while public accountability vanishes",
+      "headline": "What if gun control advocates are to blame for the failures of AR-15 bans?",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers. Many disappeared.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
