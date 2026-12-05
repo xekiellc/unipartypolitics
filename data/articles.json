@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T06:45:28.847Z",
+  "updated": "2026-12-05T08:46:56.850Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Schumer and Jeffries claim they oppose Iran war — but refuse to defund it",
-    "dek": "Democratic leadership vocally opposes military escalation while continuing to authorize the funding that makes it possible.",
+    "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
+    "dek": "Top Senate and House Democrats publicly oppose military action against Iran yet continue to fund it, exposing the gap between partisan rhetoric and legislative action.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -14,31 +14,38 @@
   "articles": [
     {
       "id": 1,
-      "category": "corruption",
-      "headline": "Trump Jr.-linked company didn't meet requirements for government money — it got paid anyway",
-      "meta": "ProPublica · today",
+      "category": "betrayal",
+      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Confusion reigns as House GOP stock-trading bills stall with no reform in sight",
-      "meta": "Politico · today",
+      "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
-      "category": "oversight",
-      "headline": "House Ethics closes inquiry into Lance Gooden with no public accounting",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
+      "category": "betrayal",
+      "headline": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "civil liberties",
-      "headline": "ICE sent thousands of Minnesota immigrants to out-of-state detention centers — many disappeared",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
+      "category": "betrayal",
+      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
