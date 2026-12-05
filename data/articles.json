@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:47:14.828Z",
+  "updated": "2026-12-05T18:45:27.460Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -29,7 +29,7 @@
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
@@ -39,6 +39,13 @@
       "headline": "House Ethics Closes Inquiry Into Lance Gooden",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
