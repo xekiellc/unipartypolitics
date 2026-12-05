@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:45:27.460Z",
+  "updated": "2026-12-05T20:48:17.205Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -16,35 +16,35 @@
       "id": 1,
       "category": "betrayal",
       "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
-      "meta": "Politics · today",
+      "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
-      "meta": "Politics · today",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
-      "meta": "Politics · today",
+      "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
       "headline": "House Ethics Closes Inquiry Into Lance Gooden",
-      "meta": "Politics · today",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 5,
       "category": "betrayal",
-      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "meta": "Politics · today",
+      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     }
   ],
