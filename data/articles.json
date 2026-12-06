@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:45:26.265Z",
+  "updated": "2026-12-06T16:47:11.738Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -29,23 +29,16 @@
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "House Ethics closes inquiry into Lance Gooden",
+      "headline": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it.",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
