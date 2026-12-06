@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:45:26.887Z",
+  "updated": "2026-12-06T12:47:14.290Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -14,37 +14,37 @@
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
-      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
+      "category": "corporate capture",
+      "headline": "Confusion reigns with dueling House GOP stock-trading bills",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
-      "meta": "ProPublica · today",
+      "category": "corruption",
+      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
+      "meta": "Accountability · today",
       "url": "https://feeds.propublica.org"
     },
     {
+      "id": 3,
+      "category": "regulatory failure",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "meta": "Investigations · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 4,
+      "category": "oversight failure",
+      "headline": "House Ethics closes inquiry into Lance Gooden",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
+    },
+    {
       "id": 5,
-      "category": "betrayal",
-      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "meta": "ProPublica · today",
+      "category": "government waste",
+      "headline": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won't Anyone Clean It Up?",
+      "meta": "Environment · today",
       "url": "https://feeds.propublica.org"
     }
   ],
