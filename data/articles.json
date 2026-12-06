@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:47:11.738Z",
+  "updated": "2026-12-06T20:47:08.098Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -14,31 +14,38 @@
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
-      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
+      "category": "corruption",
+      "headline": "Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Confusion reigns with dueling House GOP stock-trading bills",
-      "meta": "Politics · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "category": "accountability",
+      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it.",
+      "id": 3,
+      "category": "ethics",
+      "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
+    },
+    {
+      "id": 4,
+      "category": "insider",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 5,
+      "category": "civil liberties",
+      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
