@@ -1,44 +1,51 @@
 {
-  "updated": "2026-12-07T18:45:29.125Z",
+  "updated": "2026-12-07T20:47:09.338Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress strikes bipartisan air safety deal — but who really benefits?",
-    "dek": "Both parties rushed to claim credit on aviation reform while industry lobbyists quietly shaped the final language behind closed doors.",
-    "votes_r": 31,
-    "votes_d": 28,
-    "votes_yes": 59,
-    "votes_no": 12,
-    "source": "Politico"
+    "headline": "Congress passes surveillance bill with bipartisan support",
+    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
+    "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
       "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-      "meta": "ProPublica · today",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "House GOP Leaders Advance Bare-Bones Funding Bill as Both Parties Kick the Can Again",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Democratic Lawmakers Demand VA Answers — After Years of Bipartisan Budget Failures at Veterans Affairs",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "Congress Strikes Long-Elusive Deal on Air Safety Overhaul",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Inside Chuck Schumer's Long Goodbye: A Career Built on Compromise and Corporate Cash",
-      "meta": "Politico · today",
+      "headline": "House GOP Leaders Prepare to Advance Bare-Bones Funding Bill",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "Hegseth's Boat Strike Campaign Has Killed More Than 250 Civilians",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
