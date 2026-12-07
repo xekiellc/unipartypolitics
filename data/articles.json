@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:45:27.275Z",
+  "updated": "2026-12-07T08:48:00.878Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -15,36 +15,36 @@
     {
       "id": 1,
       "category": "corruption",
-      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
-      "meta": "ProPublica · today",
+      "headline": "Trump Jr.-Linked Company Got Government Money Despite Missing Requirements",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "accountability",
-      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "meta": "ProPublica · today",
+      "category": "oversight failure",
+      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "influence",
-      "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
-      "meta": "Politico · today",
+      "category": "insider dealing",
+      "headline": "Confusion Reigns as House GOP Pushes Dueling Stock-Trading Bills",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "oversight",
-      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
-      "meta": "Politico · today",
+      "category": "ethics",
+      "headline": "House Ethics Closes Inquiry Into Lance Gooden With No Action",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 5,
       "category": "civil liberties",
-      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
-      "meta": "The Intercept · today",
+      "headline": "Inside the Secret Grand Jury Fishing for Info on Gaza Posts",
+      "meta": "Politics · today",
       "url": "https://theintercept.com"
     }
   ],
