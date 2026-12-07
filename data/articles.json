@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-07T16:47:16.014Z",
+  "updated": "2026-12-07T18:45:29.125Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Fraud, politics, and scapegoating: Ohio's Medicaid system exposes bipartisan failures",
-    "dek": "A deep dive into Ohio's Medicaid fraud scandal reveals how both parties used immigrants as political cover while systemic corruption went unchecked.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
-    "source": "ProPublica"
+    "headline": "Congress strikes bipartisan air safety deal — but who really benefits?",
+    "dek": "Both parties rushed to claim credit on aviation reform while industry lobbyists quietly shaped the final language behind closed doors.",
+    "votes_r": 31,
+    "votes_d": 28,
+    "votes_yes": 59,
+    "votes_no": 12,
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Democratic lawmakers demand VA answers — but both parties built the staffing crisis",
-      "meta": "Politics · today",
+      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Congress strikes air safety deal after years of bipartisan inaction that cost lives",
-      "meta": "Politics · today",
+      "headline": "House GOP Leaders Advance Bare-Bones Funding Bill as Both Parties Kick the Can Again",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Hegseth unravels military sexual assault protections built under both Republican and Democrat administrations",
-      "meta": "Politics · today",
+      "headline": "Democratic Lawmakers Demand VA Answers — After Years of Bipartisan Budget Failures at Veterans Affairs",
+      "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Hemp chaos: Trump defies his own party as Republicans threaten shutdown over bipartisan drug policy failures",
-      "meta": "Politics · today",
+      "headline": "Inside Chuck Schumer's Long Goodbye: A Career Built on Compromise and Corporate Cash",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     }
   ],
