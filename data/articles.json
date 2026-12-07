@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:46:19.243Z",
+  "updated": "2026-12-07T02:45:28.312Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -15,36 +15,36 @@
     {
       "id": 1,
       "category": "corruption",
-      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
-      "meta": "ProPublica · today",
+      "headline": "Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "accountability",
       "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "meta": "ProPublica · today",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "ethics",
       "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
-      "meta": "Politico · today",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "oversight",
-      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
+      "category": "insider",
+      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 5,
       "category": "civil liberties",
       "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
-      "meta": "The Intercept · today",
+      "meta": "Politics · today",
       "url": "https://theintercept.com"
     }
   ],
