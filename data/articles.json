@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:45:28.312Z",
+  "updated": "2026-12-07T04:46:52.243Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -21,24 +21,24 @@
     },
     {
       "id": 2,
-      "category": "accountability",
-      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 3,
-      "category": "ethics",
+      "category": "dysfunction",
       "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
-      "id": 4,
-      "category": "insider",
-      "headline": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+      "id": 3,
+      "category": "oversight",
+      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 4,
+      "category": "ethics",
+      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 5,
