@@ -1,50 +1,43 @@
 {
-  "updated": "2026-12-07T14:45:28.070Z",
+  "updated": "2026-12-07T16:47:16.014Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress passes surveillance bill with bipartisan support",
-    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
+    "headline": "Fraud, politics, and scapegoating: Ohio's Medicaid system exposes bipartisan failures",
+    "dek": "A deep dive into Ohio's Medicaid fraud scandal reveals how both parties used immigrants as political cover while systemic corruption went unchecked.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-      "meta": "ProPublica · today",
+      "headline": "Democratic lawmakers demand VA answers — but both parties built the staffing crisis",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
-      "meta": "Politico · today",
+      "headline": "Congress strikes air safety deal after years of bipartisan inaction that cost lives",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
-      "meta": "The Intercept · today",
-      "url": "https://theintercept.com"
+      "headline": "Hegseth unravels military sexual assault protections built under both Republican and Democrat administrations",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Hill Republicans Are Furious Trump Wants to Thwart a Hemp Ban. They Could Shut Down the Government Over It.",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
-      "meta": "Politico · today",
+      "headline": "Hemp chaos: Trump defies his own party as Republicans threaten shutdown over bipartisan drug policy failures",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     }
   ],
