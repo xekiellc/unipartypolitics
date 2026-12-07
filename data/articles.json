@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-07T08:48:00.878Z",
+  "updated": "2026-12-07T10:45:27.941Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress passes surveillance bill with bipartisan support",
-    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
-    "source": "ProPublica"
+    "headline": "Confusion reigns with dueling House GOP stock-trading bills",
+    "dek": "Republicans can't agree on how to address congressional stock trading, while Democrats have long stalled on meaningful reform — leaving lawmakers free to profit on insider knowledge.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
-      "category": "corruption",
-      "headline": "Trump Jr.-Linked Company Got Government Money Despite Missing Requirements",
+      "category": "betrayal",
+      "headline": "A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "oversight failure",
-      "headline": "Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages",
+      "category": "betrayal",
+      "headline": "'We've Gone Backward': How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "insider dealing",
-      "headline": "Confusion Reigns as House GOP Pushes Dueling Stock-Trading Bills",
+      "category": "betrayal",
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "ethics",
-      "headline": "House Ethics Closes Inquiry Into Lance Gooden With No Action",
+      "category": "betrayal",
+      "headline": "Hill Republicans Are Furious Trump Wants to Thwart a Hemp Ban. They Could Shut Down the Government Over It.",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 5,
-      "category": "civil liberties",
-      "headline": "Inside the Secret Grand Jury Fishing for Info on Gaza Posts",
+      "category": "betrayal",
+      "headline": "House Ethics Closes Inquiry Into Lance Gooden",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://rss.politico.com"
     }
   ],
   "stats": {
