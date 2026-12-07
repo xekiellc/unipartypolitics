@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-07T12:47:05.306Z",
+  "updated": "2026-12-07T14:45:28.070Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Confusion reigns with dueling House GOP stock-trading bills",
-    "dek": "Republicans can't agree on how to address congressional stock trading, while both parties have long resisted meaningful reform that would end profiteering by lawmakers.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
-    "source": "Politico"
+    "headline": "Congress passes surveillance bill with bipartisan support",
+    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
+    "source": "ProPublica"
   },
   "articles": [
     {
@@ -22,19 +22,26 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+      "headline": "Confusion Reigns With Dueling House GOP Stock-Trading Bills",
+      "meta": "Politico · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 3,
+      "category": "betrayal",
+      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
       "meta": "The Intercept · today",
       "url": "https://theintercept.com"
     },
     {
-      "id": 3,
+      "id": 4,
       "category": "betrayal",
       "headline": "Hill Republicans Are Furious Trump Wants to Thwart a Hemp Ban. They Could Shut Down the Government Over It.",
       "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
-      "id": 4,
+      "id": 5,
       "category": "betrayal",
       "headline": "House Ethics Closes Inquiry Into Lance Gooden",
       "meta": "Politico · today",
