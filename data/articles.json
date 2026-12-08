@@ -1,51 +1,44 @@
 {
-  "updated": "2026-12-07T20:47:09.338Z",
+  "updated": "2026-12-08T00:46:32.243Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress passes surveillance bill with bipartisan support",
-    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
+    "headline": "Fraud, politics and the vilification of immigrants: What really happened in Ohio's Medicaid system?",
+    "dek": "A deep dive into how bipartisan political decisions shaped Medicaid fraud investigations while immigrants were scapegoated for systemic failures both parties helped create.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "headline": "Citing ProPublica, Democratic lawmakers demand answers from VA Secretary on dire staff shortages, diminished care",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "headline": "Blumenthal presses Nvidia on $25M White House ballroom donation",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Congress Strikes Long-Elusive Deal on Air Safety Overhaul",
+      "headline": "Vance leaves open idea of talking to lawmakers about Nvidia's Huang",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "House GOP Leaders Prepare to Advance Bare-Bones Funding Bill",
+      "headline": "Trump warns Democrats against a shutdown",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "Hegseth's Boat Strike Campaign Has Killed More Than 250 Civilians",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
     }
   ],
   "stats": {
