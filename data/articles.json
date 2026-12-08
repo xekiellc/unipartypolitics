@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:47:05.652Z",
+  "updated": "2026-12-08T18:45:26.426Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -14,10 +14,24 @@
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
+      "category": "surveillance",
       "headline": "Incoming House Dems urge against Section 702 renewal during lame-duck session",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
+    },
+    {
+      "id": 2,
+      "category": "corruption",
+      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "meta": "ProPublica · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 3,
+      "category": "accountability",
+      "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
+      "meta": "The Intercept · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
