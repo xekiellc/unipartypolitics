@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:47:41.731Z",
+  "updated": "2026-12-08T16:47:05.652Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -15,36 +15,8 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
-      "meta": "The Intercept · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Capitol Agenda: Thune Seeks Time as House Eyes Skinny Stopgap",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "No One Is Raising Their Hand to Succeed Chuck Schumer as Leader — Yet",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "College Sports Bill in Limbo Despite Trump's Demands",
-      "meta": "Politico · today",
+      "headline": "Incoming House Dems urge against Section 702 renewal during lame-duck session",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     }
   ],
