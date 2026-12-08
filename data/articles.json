@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-08T10:45:28.017Z",
+  "updated": "2026-12-08T12:47:41.731Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-    "dek": "A deep dive into how political actors from both parties exploited Ohio's Medicaid system while immigrants were scapegoated to cover systemic failures.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Congress passes surveillance bill with bipartisan support",
+    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Hegseth's Boat Strike Campaign Has Killed More Than 250 Civilians",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "meta": "ProPublica · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
-      "meta": "Politics · today",
+      "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
+      "meta": "The Intercept · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Blumenthal Presses Nvidia on $25M White House Ballroom Donation",
-      "meta": "Politics · today",
+      "headline": "Capitol Agenda: Thune Seeks Time as House Eyes Skinny Stopgap",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "No One Is Raising Their Hand to Succeed Chuck Schumer as Leader — Yet",
+      "meta": "Politico · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 5,
       "category": "betrayal",
       "headline": "College Sports Bill in Limbo Despite Trump's Demands",
-      "meta": "Politics · today",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     }
   ],
