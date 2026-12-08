@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:45:28.071Z",
+  "updated": "2026-12-08T04:46:05.405Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -21,22 +21,29 @@
     },
     {
       "id": 2,
-      "category": "influence",
+      "category": "betrayal",
       "headline": "Blumenthal Presses Nvidia on $25M White House Ballroom Donation",
       "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
-      "category": "betrayal",
+      "category": "failure",
       "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
       "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "power",
+      "category": "betrayal",
       "headline": "Vance Leaves Open Idea of Talking to Lawmakers About Nvidia's Huang",
+      "meta": "Politico · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 5,
+      "category": "failure",
+      "headline": "College Sports Bill in Limbo Despite Trump's Demands",
       "meta": "Politico · today",
       "url": "https://rss.politico.com"
     }
