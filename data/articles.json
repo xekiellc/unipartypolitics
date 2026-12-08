@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-08T00:46:32.243Z",
+  "updated": "2026-12-08T02:45:28.071Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Fraud, politics and the vilification of immigrants: What really happened in Ohio's Medicaid system?",
-    "dek": "A deep dive into how bipartisan political decisions shaped Medicaid fraud investigations while immigrants were scapegoated for systemic failures both parties helped create.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "headline": "Congress passes surveillance bill with bipartisan support",
+    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
-      "headline": "Citing ProPublica, Democratic lawmakers demand answers from VA Secretary on dire staff shortages, diminished care",
-      "meta": "Politics · today",
+      "category": "corruption",
+      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "meta": "ProPublica · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Blumenthal presses Nvidia on $25M White House ballroom donation",
-      "meta": "Politics · today",
+      "category": "influence",
+      "headline": "Blumenthal Presses Nvidia on $25M White House Ballroom Donation",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Vance leaves open idea of talking to lawmakers about Nvidia's Huang",
-      "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "meta": "ProPublica · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Trump warns Democrats against a shutdown",
-      "meta": "Politics · today",
+      "category": "power",
+      "headline": "Vance Leaves Open Idea of Talking to Lawmakers About Nvidia's Huang",
+      "meta": "Politico · today",
       "url": "https://rss.politico.com"
     }
   ],
