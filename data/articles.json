@@ -1,43 +1,50 @@
 {
-  "updated": "2026-12-08T08:48:01.715Z",
+  "updated": "2026-12-08T10:45:28.017Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress passes surveillance bill with bipartisan support",
-    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
+    "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+    "dek": "A deep dive into how political actors from both parties exploited Ohio's Medicaid system while immigrants were scapegoated to cover systemic failures.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
-      "category": "corruption",
-      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
+      "category": "betrayal",
+      "headline": "Hegseth's Boat Strike Campaign Has Killed More Than 250 Civilians",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
-      "category": "influence",
-      "headline": "Blumenthal Presses Nvidia on $25M White House Ballroom Donation",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
+      "category": "betrayal",
+      "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers's Posts About Gaza",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
+      "headline": "Blumenthal Presses Nvidia on $25M White House Ballroom Donation",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "power",
-      "headline": "Vance Leaves Open Idea of Talking to Lawmakers About Nvidia's Huang",
-      "meta": "Politico · today",
+      "category": "betrayal",
+      "headline": "California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "College Sports Bill in Limbo Despite Trump's Demands",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     }
   ],
