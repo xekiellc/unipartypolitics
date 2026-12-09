@@ -1,36 +1,43 @@
 {
-  "updated": "2026-12-08T20:47:25.226Z",
+  "updated": "2026-12-09T00:46:36.124Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress passes surveillance bill with bipartisan support",
-    "dek": "Both parties voted to expand surveillance powers with no reform amendments added.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
-    "source": "ProPublica"
+    "headline": "Congress races to pass year-end megadeal with little public scrutiny",
+    "dek": "Senate and House leaders from both parties push through massive legislation under deadline pressure, limiting debate and amendment opportunities.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-      "meta": "ProPublica · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
-      "meta": "The Intercept · today",
+      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
+      "meta": "National Security · today",
       "url": "https://theintercept.com"
     },
     {
+      "id": 2,
+      "category": "corruption",
+      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "meta": "Healthcare · today",
+      "url": "https://feeds.propublica.org"
+    },
+    {
       "id": 3,
-      "category": "betrayal",
-      "headline": "Incoming House Dems Urge Against Section 702 Renewal During Lame-Duck Session",
-      "meta": "Politico · today",
+      "category": "oversight",
+      "headline": "Hakeem Jeffries backs committee term limits",
+      "meta": "Congress · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 4,
+      "category": "accountability",
+      "headline": "Chinese vehicle ban hits rocks with key Senate holdout",
+      "meta": "Trade · today",
       "url": "https://rss.politico.com"
     }
   ],
