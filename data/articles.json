@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T02:45:29.853Z",
+  "updated": "2026-12-09T06:45:29.637Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Dems Could Block Money for Iran War — GOP Might Use Budget Tricks to Fund It Anyway",
-    "dek": "Both parties are maneuvering around constitutional war powers, with Democrats unwilling to act and Republicans exploiting procedural loopholes to bypass congressional oversight.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Dems Could Block Money for Iran War, But GOP Has a Trick to Fund It Anyway",
+    "dek": "Both parties are implicated as Democrats fail to use leverage while Republicans maneuver around constitutional war-funding oversight entirely.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "The Intercept"
   },
   "articles": [
@@ -16,29 +16,29 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
-      "meta": "ProPublica · today",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Defense Bill Includes Crackdown on Nvidia Chip Sales to China — With Bipartisan Backing",
-      "meta": "Politico · today",
+      "headline": "NDAA Passes With Trans Athlete Ban and Nvidia Chip Crackdown — Bipartisan Defense Spending Rolls On",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Senate Democrats Strike Deal on Committee Term Limits — A Reform Long Overdue",
-      "meta": "Politico · today",
+      "headline": "Senate Democrats Strike Deal on Committee Term Limits — A Reform That Conveniently Protects Incumbents",
+      "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "NDAA Passes With Trans Athlete Ban and Defense School Restrictions Included",
-      "meta": "Politico · today",
-      "url": "https://rss.politico.com"
+      "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
