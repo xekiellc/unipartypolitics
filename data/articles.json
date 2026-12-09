@@ -1,43 +1,50 @@
 {
-  "updated": "2026-12-09T10:45:29.464Z",
+  "updated": "2026-12-09T12:48:11.340Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Dems could block Iran war funding — but GOP has a trick to bypass them",
-    "dek": "Both parties are maneuvering around constitutional war powers, leaving voters with no meaningful check on executive military spending.",
+    "headline": "Intelligence chief makes personal push for lame-duck FISA renewal",
+    "dek": "Both parties are being lobbied to quietly renew surveillance powers during lame-duck session with little public debate or reform amendments.",
     "votes_r": 42,
     "votes_d": 36,
     "votes_yes": 78,
     "votes_no": 19,
-    "source": "The Intercept"
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "NDAA includes trans athlete ban at defense schools",
+      "headline": "Dems Could Block Money for Iran War — But GOP Has a Trick to Fund It Anyway",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Bill banning Chinese-tied vehicles could have new life",
+      "category": "corruption",
+      "headline": "NDAA Passes With Bipartisan Support Despite Controversial Rider Banning Trans Athletes at Defense Schools",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "NYC museum backs out last minute from event for book about Israel lobby",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "category": "negligence",
+      "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "meta": "Accountability · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "The Health Department built a system to fight misinformation. Then Trump dismantled it.",
+      "category": "corporate capture",
+      "headline": "Bill Banning Chinese-Tied Vehicles Stalls — Corporate Lobbying on Both Sides to Blame",
       "meta": "Politics · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 5,
+      "category": "negligence",
+      "headline": "Oklahoma's Toxic Oil Well Crisis: Regulators From Both Parties Looked the Other Way",
+      "meta": "Environment · today",
       "url": "https://feeds.propublica.org"
     }
   ],
