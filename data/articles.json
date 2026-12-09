@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T14:45:27.016Z",
+  "updated": "2026-12-09T16:48:16.997Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Intelligence chief makes personal push for lame-duck FISA renewal",
-    "dek": "Both parties are being lobbied to rubber-stamp surveillance expansion in a lame-duck session, with no reform amendments on the table.",
+    "dek": "Both parties are being lobbied to quietly renew sweeping surveillance powers before new lawmakers are seated, with little time for reform amendments.",
     "votes_r": 42,
     "votes_d": 36,
     "votes_yes": 78,
@@ -15,7 +15,7 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
+      "headline": "Dems Could Block Money for Iran War — But GOP Has a Trick to Fund It Anyway",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
@@ -37,8 +37,15 @@
       "id": 4,
       "category": "transparency",
       "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
-      "meta": "Accountability · today",
+      "meta": "Justice · today",
       "url": "https://theintercept.com"
+    },
+    {
+      "id": 5,
+      "category": "accountability",
+      "headline": "California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?",
+      "meta": "Education · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
