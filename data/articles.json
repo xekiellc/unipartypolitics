@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-09T16:48:16.997Z",
+  "updated": "2026-12-09T18:45:27.665Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Intelligence chief makes personal push for lame-duck FISA renewal",
-    "dek": "Both parties are being lobbied to quietly renew sweeping surveillance powers before new lawmakers are seated, with little time for reform amendments.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
+    "headline": "House passes shutdown patch as Senate negotiations on larger package flounder",
+    "dek": "Both parties kicked the can down the road again, passing a temporary fix while failing to reach any meaningful long-term budget agreement.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Dems Could Block Money for Iran War — But GOP Has a Trick to Fund It Anyway",
+      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
+      "category": "betrayal",
+      "headline": "House GOP leaders plan multiple stock-trading votes",
+      "meta": "Politics · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 3,
       "category": "environment",
       "headline": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
       "meta": "Investigations · today",
       "url": "https://feeds.propublica.org"
     },
     {
-      "id": 3,
-      "category": "censorship",
-      "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
-      "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
       "id": 4,
-      "category": "transparency",
+      "category": "civil liberties",
       "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
-      "meta": "Justice · today",
+      "meta": "Investigations · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 5,
       "category": "accountability",
-      "headline": "California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?",
-      "meta": "Education · today",
+      "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
   ],
