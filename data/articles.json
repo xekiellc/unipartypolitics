@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T08:47:06.629Z",
+  "updated": "2026-12-09T10:45:29.464Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Dems Could Block Money for Iran War, But GOP Has a Trick to Fund It Anyway",
-    "dek": "Both parties are maneuvering around constitutional war powers, with Democrats unwilling to fully block funding and Republicans exploiting procedural loopholes to bypass oversight.",
+    "headline": "Dems could block Iran war funding — but GOP has a trick to bypass them",
+    "dek": "Both parties are maneuvering around constitutional war powers, leaving voters with no meaningful check on executive military spending.",
     "votes_r": 42,
     "votes_d": 36,
     "votes_yes": 78,
@@ -15,28 +15,28 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio's Medicaid System?",
+      "headline": "NDAA includes trans athlete ban at defense schools",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "NDAA Passes With Bipartisan Support, Includes Trans Athlete Ban and Nvidia Chip Crackdown",
+      "headline": "Bill banning Chinese-tied vehicles could have new life",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Senate Democrats Strike Deal on Committee Term Limits — A Reform They Blocked for Decades",
+      "headline": "NYC museum backs out last minute from event for book about Israel lobby",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://theintercept.com"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "headline": "The Health Department built a system to fight misinformation. Then Trump dismantled it.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     }
