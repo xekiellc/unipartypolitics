@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T18:45:27.665Z",
+  "updated": "2026-12-09T20:47:02.755Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House passes shutdown patch as Senate negotiations on larger package flounder",
-    "dek": "Both parties kicked the can down the road again, passing a temporary fix while failing to reach any meaningful long-term budget agreement.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Congress passes shutdown patch as Senate negotiations on larger package flounder",
+    "dek": "Congress kicked the can down the road again as both parties failed to reach a meaningful budget deal, opting for a temporary patch instead of real fiscal responsibility.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "Politico"
   },
   "articles": [
@@ -22,7 +22,7 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "House GOP leaders plan multiple stock-trading votes",
+      "headline": "Senate Delays Initial Step Toward Shutdown-Averting Deal",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
@@ -30,19 +30,12 @@
       "id": 3,
       "category": "environment",
       "headline": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
-      "meta": "Investigations · today",
+      "meta": "Accountability · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "civil liberties",
-      "headline": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
-      "meta": "Investigations · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 5,
-      "category": "accountability",
       "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
