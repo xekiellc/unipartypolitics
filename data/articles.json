@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-10T15:34:44.563Z",
+  "updated": "2026-12-10T15:45:30.321Z",
   "featured": {
     "category": "betrayal",
-    "kicker": "Both parties enable surveillance state",
+    "kicker": "Both parties fail again",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
-    "dek": "Democrats leverage must-pass legislation to expand surveillance powers while Republicans exploit procedural tricks on defense spending.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Democrats and Republicans both use procedural tricks to expand surveillance powers without public debate or reform amendments.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 6,
-      "category": "betrayal",
-      "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
-      "meta": "Politics · theintercept.com",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 9,
-      "category": "betrayal",
-      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway",
-      "meta": "Politics · theintercept.com",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 5,
+      "id": 1,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Politics · theintercept.com",
-      "url": "https://theintercept.com"
+      "meta": "Surveillance · today",
+      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     },
     {
       "id": 2,
-      "category": "accountability",
-      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation",
-      "meta": "Politics · propublica.org",
-      "url": "https://feeds.propublica.org"
+      "category": "betrayal",
+      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
+      "meta": "Defense spending · yesterday",
+      "url": "https://theintercept.com/2026/12/08/iran-war-offensive-funding-democrats-republicans/"
+    },
+    {
+      "id": 3,
+      "category": "betrayal",
+      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation, Promise Hearings",
+      "meta": "Veterans Affairs · yesterday",
+      "url": "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "Capitol agenda: GOP infighting jams the year-end agenda",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/live-updates/2026/12/10/congress/gop-infighting-jams-year-end-agenda-01204039"
     }
   ],
   "stats": {
