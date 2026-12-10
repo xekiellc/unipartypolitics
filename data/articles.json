@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T06:45:28.972Z",
+  "updated": "2026-12-10T08:47:19.141Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
-    "dek": "Democratic leadership moves to embed expanded surveillance powers into legislation Congress cannot afford to reject, echoing the same bipartisan pattern of eroding civil liberties under cover of procedural necessity.",
+    "dek": "Democratic leadership moves to embed expanded domestic surveillance authorities into funding legislation, echoing bipartisan pattern of using fiscal deadlines to bypass civil liberties debate.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -21,29 +21,29 @@
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Thune readies vote on House funding patch amid Iran war stalemate",
+      "category": "neglect",
+      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by VA investigation — but promised hearings never came",
       "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "neglect",
-      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by ProPublica VA investigation, promise hearings",
+      "category": "environment",
+      "headline": "We mapped where toxic waste threatens to spew from Oklahoma oil wells — regulators from both parties looked away",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "betrayal",
+      "category": "censorship",
       "headline": "The Health Department built a system to fight misinformation. Then Trump dismantled it.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 5,
-      "category": "betrayal",
-      "headline": "Dems could block money for Iran war — GOP might use this trick to fund it anyway",
+      "category": "war powers",
+      "headline": "Dems could block money for Iran war — GOP might use budget tricks to fund it anyway",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     }
