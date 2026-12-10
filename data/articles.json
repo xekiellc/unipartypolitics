@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T10:45:29.531Z",
+  "updated": "2026-12-10T12:47:04.000Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
-    "dek": "Democratic leadership moves to embed expanded surveillance powers into legislation Congress cannot afford to reject, echoing the same bipartisan secrecy tactics both parties have long relied on.",
+    "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
+    "dek": "Democratic leadership is working to embed expanded domestic surveillance authority into legislation Congress cannot afford to reject, continuing a bipartisan tradition of eroding civil liberties under cover of urgency.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,29 +15,36 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "GOP infighting jams year-end agenda as both parties dodge accountability",
-      "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
+      "meta": "Civil Liberties · today",
+      "url": "https://theintercept.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Dems could block Iran war money — but GOP has a trick to fund it anyway",
-      "meta": "Politics · today",
+      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
+      "meta": "War Powers · today",
       "url": "https://theintercept.com"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "Incoming Veterans Committee chairs 'disturbed' by VA failures — but where were they?",
+      "category": "dysfunction",
+      "headline": "This Is How the Republican Trifecta Ends: With Fingers Pointed Across the Capitol",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Toxic waste threatens Oklahoma communities while both parties look away",
-      "meta": "Politics · today",
+      "category": "dysfunction",
+      "headline": "GOP Infighting Jams the Year-End Agenda",
+      "meta": "Congress · today",
+      "url": "https://rss.politico.com"
+    },
+    {
+      "id": 5,
+      "category": "accountability",
+      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation, Promise Hearings",
+      "meta": "Veterans · today",
       "url": "https://feeds.propublica.org"
     }
   ],
