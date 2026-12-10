@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T12:47:04.000Z",
+  "updated": "2026-12-10T14:45:30.800Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
-    "dek": "Democratic leadership is working to embed expanded domestic surveillance authority into legislation Congress cannot afford to reject, continuing a bipartisan tradition of eroding civil liberties under cover of urgency.",
+    "dek": "Democratic leadership is working to embed expanded domestic surveillance powers into legislation Congress cannot afford to reject, continuing a bipartisan tradition of eroding civil liberties under cover of urgency.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -28,24 +28,17 @@
     },
     {
       "id": 3,
-      "category": "dysfunction",
-      "headline": "This Is How the Republican Trifecta Ends: With Fingers Pointed Across the Capitol",
-      "meta": "Politics · today",
-      "url": "https://rss.politico.com"
+      "category": "betrayal",
+      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by VA Investigation, Promise Hearings",
+      "meta": "Veterans · today",
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "dysfunction",
-      "headline": "GOP Infighting Jams the Year-End Agenda",
+      "category": "corruption",
+      "headline": "GOP Infighting Jams Year-End Agenda as Both Parties Punt on Key Issues",
       "meta": "Congress · today",
       "url": "https://rss.politico.com"
-    },
-    {
-      "id": 5,
-      "category": "accountability",
-      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation, Promise Hearings",
-      "meta": "Veterans · today",
-      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
