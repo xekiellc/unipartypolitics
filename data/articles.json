@@ -1,42 +1,42 @@
 {
-  "updated": "2026-12-09T22:45:28.195Z",
+  "updated": "2026-12-10T00:46:19.679Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
-    "dek": "Both parties are maneuvering around constitutional war powers, with Democrats failing to act and Republicans seeking procedural workarounds to fund military action without oversight.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
+    "dek": "Democratic leadership moves to embed expanded domestic surveillance authorities into funding legislation, bypassing debate and reform amendments.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House passes shutdown patch as Senate negotiations on larger package flounder",
+      "headline": "House passes stock-trading restrictions in last-ditch vote",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation, Promise Hearings",
+      "category": "oversight",
+      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by ProPublica VA investigation, promise hearings",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "corruption",
-      "headline": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
-      "meta": "Politics · today",
+      "category": "environment",
+      "headline": "We mapped where toxic waste threatens to spew from Oklahoma oil wells",
+      "meta": "Environment · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "Violent Youth Crime Is Up in NYC. More Cops Haven't Solved It.",
+      "category": "civil liberties",
+      "headline": "Dems could block money for Iran war — GOP might use this trick to fund it anyway",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     }
