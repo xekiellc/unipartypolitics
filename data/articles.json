@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T00:46:19.679Z",
+  "updated": "2026-12-10T02:45:30.228Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
-    "dek": "Democratic leadership moves to embed expanded domestic surveillance authorities into funding legislation, bypassing debate and reform amendments.",
+    "dek": "Democratic leadership moves to embed expanded surveillance powers into legislation Congress cannot afford to reject, bypassing public debate and reform.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,30 +15,37 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House passes stock-trading restrictions in last-ditch vote",
+      "headline": "House passes stock-trading restrictions in last-ditch vote — but loopholes remain",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 2,
-      "category": "oversight",
-      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by ProPublica VA investigation, promise hearings",
+      "category": "betrayal",
+      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by VA investigation — but promised hearings before too",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
       "category": "environment",
-      "headline": "We mapped where toxic waste threatens to spew from Oklahoma oil wells",
+      "headline": "We mapped where toxic waste threatens to spew from Oklahoma oil wells regulators ignored",
       "meta": "Environment · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "civil liberties",
-      "headline": "Dems could block money for Iran war — GOP might use this trick to fund it anyway",
+      "category": "betrayal",
+      "headline": "Dems could block money for Iran war — but GOP may fund it anyway through procedural trick",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
+    },
+    {
+      "id": 5,
+      "category": "censorship",
+      "headline": "The health department built a system to fight misinformation. Then Trump dismantled it.",
+      "meta": "Politics · today",
+      "url": "https://feeds.propublica.org"
     }
   ],
   "stats": {
