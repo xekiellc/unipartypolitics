@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T02:45:30.228Z",
+  "updated": "2026-12-10T04:46:09.761Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
-    "dek": "Democratic leadership moves to embed expanded surveillance powers into legislation Congress cannot afford to reject, bypassing public debate and reform.",
+    "dek": "Democratic insiders are quietly working to embed expanded domestic surveillance authorities into funding legislation that Congress cannot afford to reject.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,34 +15,27 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House passes stock-trading restrictions in last-ditch vote — but loopholes remain",
+      "headline": "House passes stock-trading restrictions in last-ditch vote",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by VA investigation — but promised hearings before too",
+      "headline": "Incoming Veterans Committee chairs promise hearings after VA investigation",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 3,
-      "category": "environment",
-      "headline": "We mapped where toxic waste threatens to spew from Oklahoma oil wells regulators ignored",
-      "meta": "Environment · today",
-      "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 4,
       "category": "betrayal",
-      "headline": "Dems could block money for Iran war — but GOP may fund it anyway through procedural trick",
+      "headline": "Dems could block money for Iran war — GOP might use this trick to fund it anyway",
       "meta": "Politics · today",
       "url": "https://theintercept.com"
     },
     {
-      "id": 5,
-      "category": "censorship",
+      "id": 4,
+      "category": "betrayal",
       "headline": "The health department built a system to fight misinformation. Then Trump dismantled it.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
