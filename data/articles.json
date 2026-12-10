@@ -1,32 +1,43 @@
 {
-  "updated": "2026-12-10T15:34:38.546Z",
+  "updated": "2026-12-10T15:34:44.563Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties enable surveillance state",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
-    "dek": "Democrats leverage essential legislation to expand surveillance powers while Republicans play along with procedural tricks.",
+    "dek": "Democrats leverage must-pass legislation to expand surveillance powers while Republicans exploit procedural tricks on defense spending.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 6,
+      "category": "betrayal",
+      "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
+      "meta": "Politics · theintercept.com",
+      "url": "https://theintercept.com"
+    },
+    {
+      "id": 9,
+      "category": "betrayal",
+      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway",
+      "meta": "Politics · theintercept.com",
+      "url": "https://theintercept.com"
+    },
+    {
+      "id": 5,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Civil liberties · today",
+      "meta": "Politics · theintercept.com",
       "url": "https://theintercept.com"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
-      "meta": "Foreign policy · today",
-      "url": "https://theintercept.com"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation, Promise Hearings",
-      "meta": "Veterans affairs · today",
+      "category": "accountability",
+      "headline": "Incoming Veterans Committee Chairs 'Incredibly Disturbed' by ProPublica VA Investigation",
+      "meta": "Politics · propublica.org",
       "url": "https://feeds.propublica.org"
     }
   ],
