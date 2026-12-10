@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T04:46:09.761Z",
+  "updated": "2026-12-10T06:45:28.972Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
-    "dek": "Democratic insiders are quietly working to embed expanded domestic surveillance authorities into funding legislation that Congress cannot afford to reject.",
+    "dek": "Democratic leadership moves to embed expanded surveillance powers into legislation Congress cannot afford to reject, echoing the same bipartisan pattern of eroding civil liberties under cover of procedural necessity.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,30 +15,37 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House passes stock-trading restrictions in last-ditch vote",
+      "headline": "House passes stock-trading restrictions in last-ditch vote — but loopholes remain",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Incoming Veterans Committee chairs promise hearings after VA investigation",
+      "headline": "Thune readies vote on House funding patch amid Iran war stalemate",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://rss.politico.com"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "Dems could block money for Iran war — GOP might use this trick to fund it anyway",
+      "category": "neglect",
+      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by ProPublica VA investigation, promise hearings",
       "meta": "Politics · today",
-      "url": "https://theintercept.com"
+      "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "The health department built a system to fight misinformation. Then Trump dismantled it.",
+      "headline": "The Health Department built a system to fight misinformation. Then Trump dismantled it.",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "Dems could block money for Iran war — GOP might use this trick to fund it anyway",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com"
     }
   ],
   "stats": {
