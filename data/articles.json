@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T08:47:19.141Z",
+  "updated": "2026-12-10T10:45:29.531Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems push to slip domestic spying into must-pass funding bills",
-    "dek": "Democratic leadership moves to embed expanded domestic surveillance authorities into funding legislation, echoing bipartisan pattern of using fiscal deadlines to bypass civil liberties debate.",
+    "dek": "Democratic leadership moves to embed expanded surveillance powers into legislation Congress cannot afford to reject, echoing the same bipartisan secrecy tactics both parties have long relied on.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -15,37 +15,30 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House passes stock-trading restrictions in last-ditch vote — but loopholes remain",
+      "headline": "GOP infighting jams year-end agenda as both parties dodge accountability",
       "meta": "Politics · today",
       "url": "https://rss.politico.com"
     },
     {
       "id": 2,
-      "category": "neglect",
-      "headline": "Incoming Veterans Committee chairs 'incredibly disturbed' by VA investigation — but promised hearings never came",
+      "category": "betrayal",
+      "headline": "Dems could block Iran war money — but GOP has a trick to fund it anyway",
       "meta": "Politics · today",
-      "url": "https://feeds.propublica.org"
+      "url": "https://theintercept.com"
     },
     {
       "id": 3,
-      "category": "environment",
-      "headline": "We mapped where toxic waste threatens to spew from Oklahoma oil wells — regulators from both parties looked away",
+      "category": "betrayal",
+      "headline": "Incoming Veterans Committee chairs 'disturbed' by VA failures — but where were they?",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
     },
     {
       "id": 4,
-      "category": "censorship",
-      "headline": "The Health Department built a system to fight misinformation. Then Trump dismantled it.",
+      "category": "betrayal",
+      "headline": "Toxic waste threatens Oklahoma communities while both parties look away",
       "meta": "Politics · today",
       "url": "https://feeds.propublica.org"
-    },
-    {
-      "id": 5,
-      "category": "war powers",
-      "headline": "Dems could block money for Iran war — GOP might use budget tricks to fund it anyway",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com"
     }
   ],
   "stats": {
