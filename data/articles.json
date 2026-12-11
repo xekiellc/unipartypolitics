@@ -1,33 +1,29 @@
 {
-  "updated": "2026-12-11T12:46:10.045Z",
+  "updated": "2026-12-11T15:45:27.644Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-    "dek": "Democrats advancing surveillance expansion through procedural tactics in critical legislation.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Bipartisan surveillance expansion continues as Democrats advance FISA 702 extension through funding mechanisms.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 8,
-      "category": "betrayal",
-      "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/"
-    },
-    {
-      "id": 7,
+      "id": 1,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     },
     {
-      "id": 13,
+      "id": 2,
+      "category": "betrayal",
+      "headline": "House lawmakers again vote to curb Iran war",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781"
+    },
+    {
+      "id": 3,
       "category": "betrayal",
       "headline": "House tees up final farm bill passage in bipartisan vote",
       "meta": "Politics · today",
