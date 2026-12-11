@@ -1,40 +1,37 @@
 {
-  "updated": "2026-12-10T21:45:27.590Z",
+  "updated": "2026-12-11T03:45:26.525Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-    "dek": "Bipartisan surveillance expansion threatens privacy rights as both parties leverage emergency legislation to bypass public scrutiny.",
+    "dek": "Bipartisan surveillance expansion continues as lawmakers prioritize security overreach in critical legislation.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 7,
-      "category": "betrayal",
-      "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/"
-    },
-    {
       "id": 3,
-      "category": "accountability",
+      "category": "betrayal",
       "headline": "Incoming Veterans Committee Chairs \"Incredibly Disturbed\" by ProPublica VA Investigation, Promise Hearings",
-      "meta": "Politics · today",
+      "meta": "Government Accountability · today",
       "url": "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump"
     },
     {
-      "id": 6,
-      "category": "surveillance",
-      "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
+      "id": 7,
+      "category": "betrayal",
+      "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
+      "meta": "Surveillance · today",
+      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/"
     },
     {
-      "id": 0,
-      "category": "regulatory-capture",
-      "headline": "A Federal Ban May Shut Down the \"Wild West\" of Colorado's Lucrative Hemp Industry",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban"
+      "id": 6,
+      "category": "betrayal",
+      "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
+      "meta": "Civil Liberties · today",
+      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     }
   ],
   "stats": {
