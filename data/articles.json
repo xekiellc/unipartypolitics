@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-11T18:46:10.387Z",
+  "updated": "2026-12-11T21:45:26.859Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-    "dek": "Democrats attempting to expand surveillance powers through must-pass legislation with minimal oversight.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Democrats and Republicans both use budget deadlines to expand surveillance powers without public scrutiny or reform amendments.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "The Intercept"
   },
   "articles": [
@@ -22,16 +22,16 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "House lawmakers again vote to curb Iran war",
-      "meta": "Politics · yesterday",
-      "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781"
+      "headline": "The Democrats Just Doubled Down on Gerontocracy",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "House Democrats voted for generational change. Octogenarians will still run top committees.",
-      "meta": "Politics · yesterday",
-      "url": "https://www.politico.com/news/2026/12/10/house-democrats-generational-change-01205053"
+      "headline": "House lawmakers again vote to curb Iran war",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781"
     }
   ],
   "stats": {
