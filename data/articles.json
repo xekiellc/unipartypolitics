@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-12T06:46:07.953Z",
+  "updated": "2026-12-12T12:46:09.939Z",
   "featured": {
     "category": "betrayal",
-    "kicker": "Both parties fail again",
-    "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
-    "dek": "Democrats advance surveillance expansion through legislative maneuvering while Republicans enable the strategy.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "kicker": "Both parties enable surveillance",
+    "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
+    "dek": "Democrats advancing FISA 702 surveillance extension through budget process with bipartisan support, limiting debate and reform amendments.",
     "source": "The Intercept"
   },
   "articles": [
@@ -16,21 +12,28 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Politics · today",
+      "meta": "Government Overreach · today",
       "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The Democrats Just Doubled Down on Gerontocracy",
+      "headline": "Why Democrats chose to duck a shutdown fight over Iran — for now",
       "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
+      "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596"
     },
     {
       "id": 3,
       "category": "betrayal",
+      "headline": "The Democrats Just Doubled Down on Gerontocracy",
+      "meta": "Democratic Leadership · today",
+      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
       "headline": "Congress approves 3-month funding patch, ending shutdown threat",
-      "meta": "Politics · today",
+      "meta": "Bipartisan Dysfunction · today",
       "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
     }
   ],
