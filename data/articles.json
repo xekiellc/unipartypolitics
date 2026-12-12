@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-11T21:45:26.859Z",
+  "updated": "2026-12-12T00:46:17.830Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-    "dek": "Democrats and Republicans both use budget deadlines to expand surveillance powers without public scrutiny or reform amendments.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
+    "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
+    "dek": "Democrats advancing surveillance expansion through procedural tactics in government funding legislation.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
@@ -29,9 +29,9 @@
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "House lawmakers again vote to curb Iran war",
+      "headline": "Democrats ducked a shutdown brawl over Iran. They insist the fight is just beginning.",
       "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781"
+      "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596"
     }
   ],
   "stats": {
