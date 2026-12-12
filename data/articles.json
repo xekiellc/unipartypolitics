@@ -1,40 +1,37 @@
 {
-  "updated": "2026-12-12T15:45:27.233Z",
+  "updated": "2026-12-12T18:46:07.968Z",
   "featured": {
     "category": "betrayal",
-    "kicker": "Both parties fail again",
-    "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-    "dek": "Democrats and Republicans use procedural tactics to expand surveillance powers without public debate or reform amendments.",
+    "kicker": "Both parties enable surveillance state",
+    "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
+    "dek": "Democrats advance surveillance expansion through procedural maneuvers while Republicans enable the strategy.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 8,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Government Overreach · today",
+      "meta": "Government surveillance · today",
       "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     },
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Why Democrats chose to duck a shutdown fight over Iran — for now",
-      "meta": "Bipartisan Capitulation · today",
-      "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Congress approves 3-month funding patch, ending shutdown threat",
-      "meta": "Empty Gestures · today",
-      "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
-    },
-    {
-      "id": 4,
+      "id": 5,
       "category": "betrayal",
       "headline": "The Democrats Just Doubled Down on Gerontocracy",
-      "meta": "Democratic Failure · today",
+      "meta": "Democratic leadership · today",
       "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
+    },
+    {
+      "id": 12,
+      "category": "betrayal",
+      "headline": "Why Democrats chose to duck a shutdown fight over Iran — for now",
+      "meta": "Congressional failure · today",
+      "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596"
     }
   ],
   "stats": {
