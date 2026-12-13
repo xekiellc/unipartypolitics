@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T15:45:27.268Z",
+  "updated": "2026-12-13T18:46:06.650Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
-    "dek": "Democrats advance surveillance expansion through procedural tactics, continuing bipartisan pattern of eroding privacy protections.",
+    "dek": "Democrats advancing surveillance expansion through must-pass legislation without transparency or reform measures.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,19 +12,19 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Government surveillance · today",
+      "meta": "Government Surveillance · today",
       "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     },
     {
       "id": 2,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "The Democrats Just Doubled Down on Gerontocracy",
-      "meta": "Democratic leadership · today",
+      "meta": "Democratic Leadership · today",
       "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
     },
     {
       "id": 3,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Congress approves 3-month funding patch, ending shutdown threat",
       "meta": "Congress · today",
       "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
