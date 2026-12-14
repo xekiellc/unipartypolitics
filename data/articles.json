@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T12:46:33.675Z",
+  "updated": "2026-12-14T15:45:27.771Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Military leadership seeks reduced congressional scrutiny while defense budget expands to historic levels.",
+    "dek": "Bipartisan support for defense spending increases while Pentagon resists congressional oversight measures.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,7 +12,7 @@
       "id": 1,
       "category": "betrayal",
       "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Government · today",
+      "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     },
     {
@@ -26,14 +26,14 @@
       "id": 3,
       "category": "betrayal",
       "headline": "Congress approves 3-month funding patch, ending shutdown threat",
-      "meta": "Congress · today",
+      "meta": "Politics · today",
       "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
     },
     {
       "id": 4,
       "category": "betrayal",
       "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Environment · today",
+      "meta": "Politics · today",
       "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
     }
   ],
