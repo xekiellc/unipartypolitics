@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-14T15:45:27.771Z",
+  "updated": "2026-12-14T18:46:10.782Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Bipartisan support for defense spending increases while Pentagon resists congressional oversight measures.",
+    "dek": "Pentagon seeks to reduce congressional oversight mechanisms while defense budget balloons, with bipartisan support for military spending priorities.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 5,
+      "category": "betrayal",
+      "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
+      "meta": "Defense · today",
+      "url": "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/"
+    },
+    {
+      "id": 6,
       "category": "betrayal",
       "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Politics · today",
+      "meta": "Government · today",
       "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     },
     {
-      "id": 2,
+      "id": 7,
       "category": "betrayal",
       "headline": "The Democrats Just Doubled Down on Gerontocracy",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
     },
     {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Congress approves 3-month funding patch, ending shutdown threat",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
-    },
-    {
-      "id": 4,
+      "id": 0,
       "category": "betrayal",
       "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Politics · today",
+      "meta": "Environment · today",
       "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
     }
   ],
