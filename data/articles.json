@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T06:46:00.199Z",
+  "updated": "2026-12-14T09:45:27.618Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Establishment Dems Push to Slip Domestic Spying Into \"Must-Pass\" Funding Bills",
-    "dek": "Democrats advance surveillance expansion through budget processes, continuing bipartisan pattern of eroding privacy protections.",
+    "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
+    "dek": "Democrats advancing surveillance expansion through must-pass legislation without transparency or reform.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,21 +12,21 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "meta": "Surveillance · today",
+      "meta": "Surveillance · The Intercept",
       "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Congress approves 3-month funding patch, ending shutdown threat",
-      "meta": "Politics · today",
+      "meta": "Congress · Politico",
       "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "The Democrats Just Doubled Down on Gerontocracy",
-      "meta": "Politics · today",
+      "meta": "Leadership · The Intercept",
       "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
     }
   ],
