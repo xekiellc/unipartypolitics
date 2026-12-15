@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-15T00:46:09.656Z",
+  "updated": "2026-12-15T03:45:29.087Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Bipartisan support for reducing accountability on defense expenditures continues despite calls for transparency.",
+    "dek": "Bipartisan resistance to accountability mechanisms enables unchecked military expenditures.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 6,
+      "id": 1,
       "category": "betrayal",
-      "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-      "meta": "Defense · today",
-      "url": "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/"
+      "headline": "Top E&C lawmakers reject calls for AI select committee",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/live-updates/2026/12/14/congress/top-e-c-lawmakers-reject-calls-for-ai-select-committee-01211334"
     },
     {
-      "id": 7,
-      "category": "betrayal",
-      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Government · today",
-      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
-    },
-    {
-      "id": 10,
+      "id": 2,
       "category": "betrayal",
       "headline": "White House: Lutnick won't divulge private conversations with Trump to Congress",
-      "meta": "Congress · today",
+      "meta": "Executive · today",
       "url": "https://www.politico.com/live-updates/2026/12/14/congress/lutnicks-testimony-01210877"
     },
     {
-      "id": 0,
+      "id": 3,
       "category": "betrayal",
       "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Environment · today",
+      "meta": "Environmental · today",
       "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+      "meta": "Accountability · today",
+      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     }
   ],
   "stats": {
