@@ -1,40 +1,33 @@
 {
-  "updated": "2026-12-15T09:45:27.226Z",
+  "updated": "2026-12-15T12:46:18.274Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Bipartisan failure to maintain accountability over massive defense expenditures despite party differences.",
+    "dek": "Bipartisan failure to maintain fiscal accountability on defense spending regardless of administration.",
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
+      "headline": "TikTok settlement funds diverted to Trump's arch spur probe from California senators",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/15/congress/senators-probe-tiktok-blanche-01211134"
+    },
+    {
+      "id": 2,
+      "category": "betrayal",
       "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     },
     {
-      "id": 2,
-      "category": "betrayal",
+      "id": 3,
+      "category": "corruption",
       "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
       "meta": "Politics · today",
       "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "White House: Lutnick won't divulge private conversations with Trump to Congress",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/14/congress/lutnicks-testimony-01210877"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "The Democrats Just Doubled Down on Gerontocracy",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
     }
   ],
   "stats": {
