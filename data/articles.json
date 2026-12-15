@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T03:45:29.087Z",
+  "updated": "2026-12-15T06:46:05.359Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Bipartisan resistance to accountability mechanisms enables unchecked military expenditures.",
+    "dek": "Bipartisan resistance to accountability measures enables unchecked defense spending growth.",
     "source": "The Intercept"
   },
   "articles": [
@@ -19,21 +19,21 @@
       "id": 2,
       "category": "betrayal",
       "headline": "White House: Lutnick won't divulge private conversations with Trump to Congress",
-      "meta": "Executive · today",
+      "meta": "Congress · today",
       "url": "https://www.politico.com/live-updates/2026/12/14/congress/lutnicks-testimony-01210877"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Environmental · today",
+      "meta": "Environment · today",
       "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
     },
     {
       "id": 4,
       "category": "betrayal",
       "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Accountability · today",
+      "meta": "Government · today",
       "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     }
   ],
