@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-15T06:46:05.359Z",
+  "updated": "2026-12-15T09:45:27.226Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Bipartisan resistance to accountability measures enables unchecked defense spending growth.",
+    "dek": "Bipartisan failure to maintain accountability over massive defense expenditures despite party differences.",
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Top E&C lawmakers reject calls for AI select committee",
-      "meta": "Congress · today",
-      "url": "https://www.politico.com/live-updates/2026/12/14/congress/top-e-c-lawmakers-reject-calls-for-ai-select-committee-01211334"
+      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "White House: Lutnick won't divulge private conversations with Trump to Congress",
-      "meta": "Congress · today",
-      "url": "https://www.politico.com/live-updates/2026/12/14/congress/lutnicks-testimony-01210877"
+      "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Environment · today",
-      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
+      "headline": "White House: Lutnick won't divulge private conversations with Trump to Congress",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/14/congress/lutnicks-testimony-01210877"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Government · today",
-      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
+      "headline": "The Democrats Just Doubled Down on Gerontocracy",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
     }
   ],
   "stats": {
