@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-14T21:45:28.741Z",
+  "updated": "2026-12-15T00:46:09.656Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Military leadership seeks reduced congressional oversight while defense budget balloons to historic levels.",
+    "dek": "Bipartisan support for reducing accountability on defense expenditures continues despite calls for transparency.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 6,
       "category": "betrayal",
-      "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Environmental Policy · ProPublica",
-      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
-    },
-    {
-      "id": 5,
-      "category": "betrayal",
-      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Government Accountability · The Intercept",
-      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
+      "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
+      "meta": "Defense · today",
+      "url": "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/"
     },
     {
       "id": 7,
       "category": "betrayal",
-      "headline": "The Democrats Just Doubled Down on Gerontocracy",
-      "meta": "Democratic Leadership · The Intercept",
-      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/"
+      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+      "meta": "Government · today",
+      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
     },
     {
-      "id": 12,
+      "id": 10,
       "category": "betrayal",
-      "headline": "Capitol agenda: Year-end bills wait on defense deal",
-      "meta": "Congress · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/14/congress/year-end-bills-wait-on-defense-deal-01209212"
+      "headline": "White House: Lutnick won't divulge private conversations with Trump to Congress",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/live-updates/2026/12/14/congress/lutnicks-testimony-01210877"
+    },
+    {
+      "id": 0,
+      "category": "betrayal",
+      "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
+      "meta": "Environment · today",
+      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
     }
   ],
   "stats": {
