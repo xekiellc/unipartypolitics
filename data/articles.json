@@ -1,33 +1,37 @@
 {
-  "updated": "2026-12-15T12:46:18.274Z",
+  "updated": "2026-12-16T12:46:15.652Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-    "dek": "Bipartisan failure to maintain fiscal accountability on defense spending regardless of administration.",
+    "headline": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
+    "dek": "Democratic leader prepared to support expanded surveillance powers until Republican hardliners blocked the vote, exposing bipartisan willingness to expand government spying.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
+      "id": 0,
+      "category": "betrayal",
+      "headline": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek"
+    },
+    {
       "id": 1,
       "category": "betrayal",
-      "headline": "TikTok settlement funds diverted to Trump's arch spur probe from California senators",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/15/congress/senators-probe-tiktok-blanche-01211134"
+      "headline": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/"
-    },
-    {
-      "id": 3,
-      "category": "corruption",
-      "headline": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane"
+      "headline": "Election Deniers Scramble to Keep Hold Over Georgia's Election Board Before Democrats Take Office",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws"
     }
   ],
   "stats": {
