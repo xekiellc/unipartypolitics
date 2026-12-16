@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-16T15:45:28.863Z",
+  "updated": "2026-12-16T18:46:28.359Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
-    "dek": "Democratic leadership prepared to advance surveillance expansion until Republican hardliners blocked the vote, exposing bipartisan willingness to expand domestic spying powers.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Democratic leadership prepared to capitulate on FISA surveillance expansion, exposing bipartisan willingness to expand government spying powers.",
     "source": "The Intercept"
   },
   "articles": [
@@ -16,21 +12,21 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign",
-      "meta": "Corruption · ProPublica",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
-      "meta": "Oversight Failure · ProPublica",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "Election Deniers Scramble to Keep Hold Over Georgia's Election Board Before Democrats Take Office",
-      "meta": "Democracy · ProPublica",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws"
     }
   ],
