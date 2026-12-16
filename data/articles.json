@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-16T18:46:28.359Z",
+  "updated": "2026-12-16T21:45:28.113Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
-    "dek": "Democratic leadership prepared to capitulate on FISA surveillance expansion, exposing bipartisan willingness to expand government spying powers.",
+    "dek": "Democratic leader prepared to support expanded surveillance powers until Republican hardliners intervened, exposing bipartisan willingness to expand government spying.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
@@ -17,7 +21,7 @@
     },
     {
       "id": 2,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
       "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation"
@@ -25,9 +29,9 @@
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Election Deniers Scramble to Keep Hold Over Georgia's Election Board Before Democrats Take Office",
+      "headline": "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy.",
       "meta": "Politics · ProPublica",
-      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws"
+      "url": "https://www.propublica.org/article/mitch-mcconnell-senate-legacy-retired"
     }
   ],
   "stats": {
