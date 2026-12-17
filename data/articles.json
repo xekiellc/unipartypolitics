@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T09:45:33.558Z",
+  "updated": "2026-12-17T12:46:07.326Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House Democrats help Republicans pass 6-month spy power renewal",
-    "dek": "Democrats joined Republicans to extend surveillance powers without meaningful reform amendments.",
+    "dek": "Bipartisan support expands surveillance authorities with minimal oversight reforms.",
     "votes_r": 42,
     "votes_d": 36,
     "votes_yes": 78,
@@ -13,32 +13,25 @@
   },
   "articles": [
     {
-      "id": 1,
+      "id": 4,
       "category": "betrayal",
       "headline": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign",
-      "meta": "Corruption · ProPublica",
+      "meta": "Politics · corruption",
       "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek"
     },
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
-      "meta": "Oversight · ProPublica",
-      "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation"
+      "id": 12,
+      "category": "oversight",
+      "headline": "Raskin probing DOJ and FBI handling of Nvidia scandal",
+      "meta": "Politics · investigation",
+      "url": "https://www.politico.com/live-updates/2026/12/17/congress/raskins-nvidia-probe-01217060"
     },
     {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Election Deniers Scramble to Keep Hold Over Georgia's Election Board Before Democrats Take Office",
-      "meta": "Elections · ProPublica",
-      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "Leading Abortion Group Rejects Democrats' Plan to Restore Roe Status Quo",
-      "meta": "Accountability · The Intercept",
-      "url": "https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/"
+      "id": 9,
+      "category": "military",
+      "headline": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
+      "meta": "Defense · accountability",
+      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/"
     }
   ],
   "stats": {
