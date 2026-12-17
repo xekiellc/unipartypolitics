@@ -1,44 +1,37 @@
 {
-  "updated": "2026-12-17T00:46:15.909Z",
+  "updated": "2026-12-17T03:45:27.390Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Defense Contractor Illegally Bankrolled Top Senate Democrat's Campaign",
-    "dek": "FBI investigation reveals defense contractor Martin Kao made illegal campaign contributions to Senator Brian Schatz, exposing Democratic fundraising vulnerabilities.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "FBI investigation reveals defense contractor provided illegal campaign contributions to Senator Brian Schatz, exposing Democratic Party fundraising vulnerabilities.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "ProPublica"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Election Deniers Scramble to Keep Hold Over Georgia's Election Board Before Democrats Take Office",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws"
-    },
-    {
-      "id": 2,
-      "category": "corruption",
       "headline": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
       "meta": "Politics · today",
       "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation"
     },
     {
-      "id": 3,
+      "id": 2,
+      "category": "betrayal",
+      "headline": "Election Deniers Scramble to Keep Hold Over Georgia's Election Board Before Democrats Take Office",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws"
+    },
+    {
+      "id": 6,
       "category": "betrayal",
       "headline": "Leading Abortion Group Rejects Democrats' Plan to Restore Roe Status Quo",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/"
-    },
-    {
-      "id": 4,
-      "category": "corruption",
-      "headline": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/"
     }
   ],
   "stats": {
