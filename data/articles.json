@@ -1,37 +1,47 @@
 {
-  "updated": "2026-12-17T12:46:07.326Z",
+  "updated": "2026-12-17T15:45:33.009Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House Democrats help Republicans pass 6-month spy power renewal",
-    "dek": "Bipartisan support expands surveillance authorities with minimal oversight reforms.",
-    "votes_r": 42,
-    "votes_d": 36,
-    "votes_yes": 78,
-    "votes_no": 19,
-    "source": "Politico"
+    "headline": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign",
+    "dek": "Campaign finance violations expose regulatory failures across both parties.",
+    "source": "ProPublica"
   },
   "articles": [
     {
+      "id": 1,
+      "category": "corruption",
+      "headline": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn't.",
+      "meta": "Corporate oversight · today",
+      "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis"
+    },
+    {
+      "id": 2,
+      "category": "regulatory-failure",
+      "headline": "Inside Some of the Least Regulated Schools in the Country",
+      "meta": "Education · today",
+      "url": "https://www.propublica.org/article/microschools-child-safety-west-virginia-arkansas"
+    },
+    {
+      "id": 3,
+      "category": "regulatory-failure",
+      "headline": "California Depends on Volunteers to Discipline Educators. The State Provides Zero Guidelines.",
+      "meta": "Education · today",
+      "url": "https://www.propublica.org/article/california-teacher-misconduct-disciplinary-guidelines"
+    },
+    {
       "id": 4,
       "category": "betrayal",
-      "headline": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign",
-      "meta": "Politics · corruption",
-      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek"
-    },
-    {
-      "id": 12,
-      "category": "oversight",
-      "headline": "Raskin probing DOJ and FBI handling of Nvidia scandal",
-      "meta": "Politics · investigation",
-      "url": "https://www.politico.com/live-updates/2026/12/17/congress/raskins-nvidia-probe-01217060"
-    },
-    {
-      "id": 9,
-      "category": "military",
       "headline": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-      "meta": "Defense · accountability",
+      "meta": "Defense · today",
       "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/"
+    },
+    {
+      "id": 5,
+      "category": "regulatory-failure",
+      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "meta": "Justice · today",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
     }
   ],
   "stats": {
