@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-17T18:46:04.423Z",
+  "updated": "2026-12-17T21:45:28.079Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Democrats declare victory over GOP push to name new GAO chief",
-    "dek": "Partisan gridlock blocks Government Accountability Office leadership appointment, hampering oversight capabilities across administrations.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Ethics investigations reveal corruption across party lines",
+    "dek": "Congressional ethics probes target both Democratic and Republican members for financial disclosure violations and campaign finance improprieties.",
+    "votes_r": 1,
+    "votes_d": 1,
+    "votes_yes": 2,
+    "votes_no": 0,
     "source": "Politico"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 10,
+      "category": "betrayal",
+      "headline": "Ethics watchdog recommends dismissing improper financial disclosure allegations against Omar",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/17/congress/ilhan-omar-financial-disclosures-investigation-01218895"
+    },
+    {
+      "id": 11,
+      "category": "betrayal",
+      "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/17/congress/house-ethics-andy-ogles-campaign-finance-01218835"
+    },
+    {
+      "id": 6,
       "category": "betrayal",
       "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "meta": "Government Accountability · today",
+      "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
     },
     {
-      "id": 2,
+      "id": 9,
       "category": "betrayal",
       "headline": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-      "meta": "Military Oversight · today",
+      "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "California Depends on Volunteers to Discipline Educators. The State Provides Zero Guidelines.",
-      "meta": "Regulatory Failure · today",
-      "url": "https://www.propublica.org/article/california-teacher-misconduct-disciplinary-guidelines"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There's More Work to Be Done.",
-      "meta": "Environmental Accountability · today",
-      "url": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa"
     }
   ],
   "stats": {
