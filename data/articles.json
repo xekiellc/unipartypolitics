@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-17T06:46:05.698Z",
+  "updated": "2026-12-17T09:45:33.558Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House Democrats help Republicans pass 6-month spy power renewal",
-    "dek": "Bipartisan support enables expansion of surveillance authorities without meaningful reform.",
+    "dek": "Democrats joined Republicans to extend surveillance powers without meaningful reform amendments.",
+    "votes_r": 42,
+    "votes_d": 36,
+    "votes_yes": 78,
+    "votes_no": 19,
     "source": "Politico"
   },
   "articles": [
@@ -32,9 +36,9 @@
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy.",
-      "meta": "Leadership · ProPublica",
-      "url": "https://www.propublica.org/article/mitch-mcconnell-senate-legacy-retired"
+      "headline": "Leading Abortion Group Rejects Democrats' Plan to Restore Roe Status Quo",
+      "meta": "Accountability · The Intercept",
+      "url": "https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/"
     }
   ],
   "stats": {
