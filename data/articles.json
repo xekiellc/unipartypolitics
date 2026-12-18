@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-18T09:45:28.695Z",
+  "updated": "2026-12-18T12:46:18.030Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
-    "dek": "Republican campaign finance violations demonstrate bipartisan pattern of legal accountability failures.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "dek": "Republican lawmaker faces criminal referral for campaign finance violations, highlighting ongoing corruption across party lines.",
     "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Ethics watchdog recommends dismissing improper financial disclosure allegations against Omar",
+      "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
       "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/17/congress/ilhan-omar-financial-disclosures-investigation-01218895"
+      "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
       "id": 2,
@@ -29,9 +25,16 @@
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
+      "headline": "\"Why Won't Anyone Do Anything?\": For These Women in Federal Prison, Rape Came With Their Sentence",
       "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/"
+      "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "New Epstein law immediately tests DOJ",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211"
     }
   ],
   "stats": {
