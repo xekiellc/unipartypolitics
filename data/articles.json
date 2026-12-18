@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-18T00:46:13.903Z",
+  "updated": "2026-12-18T03:45:27.751Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
-    "dek": "Republican campaign finance violations expose ongoing corruption across party lines.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "headline": "Ethics watchdog finds improper disclosures across party lines",
+    "dek": "Financial disclosure violations investigated for members of both parties, exposing systematic failures in congressional accountability.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
+      "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/17/congress/house-ethics-andy-ogles-campaign-finance-01218835"
+    },
+    {
+      "id": 2,
+      "category": "betrayal",
       "headline": "Ethics watchdog recommends dismissing improper financial disclosure allegations against Omar",
       "meta": "Politics · today",
       "url": "https://www.politico.com/live-updates/2026/12/17/congress/ilhan-omar-financial-disclosures-investigation-01218895"
     },
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
-    },
-    {
       "id": 3,
       "category": "betrayal",
-      "headline": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
+      "headline": "The day Donald Trump lost Congress",
       "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/"
+      "url": "https://www.politico.com/news/2026/12/17/donald-trump-loses-congress-gop-01220135"
     },
     {
       "id": 4,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
-      "meta": "Politics · today",
+      "meta": "Investigation · today",
       "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement"
     }
   ],
