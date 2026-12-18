@@ -1,44 +1,40 @@
 {
-  "updated": "2026-12-18T15:45:27.814Z",
+  "updated": "2026-12-18T18:46:04.798Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Federal agencies detain immigrants despite dropped charges",
-    "dek": "Democrats and Republicans both enable indefinite detention of immigrant teens after criminal cases dismissed.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
-    "source": "The Intercept"
+    "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
+    "dek": "State leaders broke commitments to vulnerable populations while cooperating with federal enforcement.",
+    "source": "ProPublica"
   },
   "articles": [
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
-    },
-    {
-      "id": 8,
+      "id": 1,
       "category": "betrayal",
       "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "meta": "Politics · today",
+      "meta": "Justice · today",
       "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
     },
     {
-      "id": 11,
+      "id": 2,
       "category": "betrayal",
-      "headline": "New Epstein law immediately tests DOJ",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211"
+      "headline": "\"Why Won't Anyone Do Anything?\": For These Women in Federal Prison, Rape Came With Their Sentence",
+      "meta": "Justice · today",
+      "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "\"Why Won't Anyone Do Anything?\": For These Women in Federal Prison, Rape Came With Their Sentence",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles"
+      "headline": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
+      "meta": "Justice · today",
+      "url": "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+      "meta": "Economy · today",
+      "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement"
     }
   ],
   "stats": {
