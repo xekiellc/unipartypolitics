@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T03:45:27.751Z",
+  "updated": "2026-12-18T06:46:03.832Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Ethics watchdog finds improper disclosures across party lines",
-    "dek": "Financial disclosure violations investigated for members of both parties, exposing systematic failures in congressional accountability.",
+    "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
+    "dek": "Republican congressman Andy Ogles faces criminal referral for campaign finance violations, highlighting corruption across party lines.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -15,30 +15,23 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/17/congress/house-ethics-andy-ogles-campaign-finance-01218835"
-    },
-    {
-      "id": 2,
-      "category": "betrayal",
       "headline": "Ethics watchdog recommends dismissing improper financial disclosure allegations against Omar",
       "meta": "Politics · today",
       "url": "https://www.politico.com/live-updates/2026/12/17/congress/ilhan-omar-financial-disclosures-investigation-01218895"
     },
     {
-      "id": 3,
+      "id": 2,
       "category": "betrayal",
       "headline": "The day Donald Trump lost Congress",
       "meta": "Politics · today",
       "url": "https://www.politico.com/news/2026/12/17/donald-trump-loses-congress-gop-01220135"
     },
     {
-      "id": 4,
-      "category": "corruption",
-      "headline": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
-      "meta": "Investigation · today",
-      "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement"
+      "id": 3,
+      "category": "betrayal",
+      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
     }
   ],
   "stats": {
