@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18T06:46:03.832Z",
+  "updated": "2026-12-18T09:45:28.695Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
-    "dek": "Republican congressman Andy Ogles faces criminal referral for campaign finance violations, highlighting corruption across party lines.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Republican campaign finance violations demonstrate bipartisan pattern of legal accountability failures.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "Politico"
   },
   "articles": [
@@ -22,16 +22,16 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The day Donald Trump lost Congress",
+      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
       "meta": "Politics · today",
-      "url": "https://www.politico.com/news/2026/12/17/donald-trump-loses-congress-gop-01220135"
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "headline": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
       "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
+      "url": "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/"
     }
   ],
   "stats": {
