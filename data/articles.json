@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T09:45:31.296Z",
+  "updated": "2026-12-19T12:46:15.968Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-    "dek": "Bipartisan oversight failure allows corporate interests to influence trade policy decisions.",
+    "dek": "Bipartisan silence as lawmakers face potential conflicts of interest in major tech regulation vote.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -13,25 +13,25 @@
   },
   "articles": [
     {
-      "id": 3,
+      "id": 1,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Immigration · today",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
-      "id": 9,
+      "id": 2,
       "category": "betrayal",
-      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "meta": "Justice · today",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     },
     {
-      "id": 4,
+      "id": 3,
       "category": "betrayal",
-      "headline": "\"Why Won't Anyone Do Anything?\": For These Women in Federal Prison, Rape Came With Their Sentence",
-      "meta": "Justice · today",
-      "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles"
+      "headline": "Democrats plan crackdown on prediction-market trading, sexual misconduct in new House rules",
+      "meta": "Politics · Politico",
+      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-democrats-rules-01221045"
     }
   ],
   "stats": {
