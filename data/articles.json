@@ -1,37 +1,33 @@
 {
-  "updated": "2026-12-18T21:45:28.929Z",
+  "updated": "2026-12-19T00:46:04.301Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-    "dek": "State leaders broke commitments to vulnerable populations by cooperating with federal enforcement priorities.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "State officials broke commitments to vulnerable populations through cooperation with federal enforcement.",
     "source": "ProPublica"
   },
   "articles": [
     {
-      "id": 4,
+      "id": 1,
       "category": "betrayal",
       "headline": "\"Why Won't Anyone Do Anything?\": For These Women in Federal Prison, Rape Came With Their Sentence",
-      "meta": "Criminal justice · ProPublica",
+      "meta": "Politics · today",
       "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles"
+    },
+    {
+      "id": 2,
+      "category": "betrayal",
+      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
-    },
-    {
-      "id": 9,
-      "category": "betrayal",
-      "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "meta": "Immigration · The Intercept",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     }
   ],
   "stats": {
