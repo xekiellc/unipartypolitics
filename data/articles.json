@@ -1,33 +1,37 @@
 {
-  "updated": "2026-12-19T00:46:04.301Z",
+  "updated": "2026-12-19T03:45:40.633Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-    "dek": "State officials broke commitments to vulnerable populations through cooperation with federal enforcement.",
-    "source": "ProPublica"
+    "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
+    "dek": "Bipartisan silence as lawmakers face corporate influence in critical technology policy decisions.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
+    "source": "Politico"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 3,
+      "category": "betrayal",
+      "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
+    },
+    {
+      "id": 4,
       "category": "betrayal",
       "headline": "\"Why Won't Anyone Do Anything?\": For These Women in Federal Prison, Rape Came With Their Sentence",
       "meta": "Politics · today",
       "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles"
     },
     {
-      "id": 2,
+      "id": 9,
       "category": "betrayal",
       "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     }
   ],
   "stats": {
