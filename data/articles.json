@@ -1,37 +1,36 @@
 {
-  "updated": "2026-12-19T18:46:05.513Z",
+  "updated": "2026-12-19T21:45:27.196Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-    "dek": "Bipartisan lawmakers navigate corporate interests while addressing export control policy.",
+    "dek": "Bipartisan lawmakers move forward on chip export policy as corporate interests intersect with national security decisions.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
     "votes_no": null,
-    "source": "Politico",
-    "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+    "source": "Politico"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 4,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Immigration · today",
+      "meta": "Immigration Policy · ProPublica",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
-    },
-    {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Education · today",
-      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     },
     {
       "id": 3,
       "category": "betrayal",
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "meta": "Education Policy · ProPublica",
+      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
+    },
+    {
+      "id": 12,
+      "category": "betrayal",
       "headline": "Democrats plan crackdown on prediction-market trading, sexual misconduct in new House rules",
-      "meta": "Congress · today",
+      "meta": "Congress · Politico",
       "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-democrats-rules-01221045"
     }
   ],
