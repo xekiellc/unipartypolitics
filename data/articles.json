@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-20T09:45:27.285Z",
+  "updated": "2026-12-20T12:46:09.818Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-    "dek": "State officials broke commitments to immigrant communities by cooperating with federal deportation enforcement.",
+    "headline": "Senate wraps up year leaving defense priorities behind",
+    "dek": "Bipartisan gridlock prevents passage of key defense legislation as Senate concludes final votes.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
     "votes_no": null,
-    "source": "ProPublica"
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-      "meta": "Politics · December 18",
-      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+      "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
+      "meta": "Immigration · today",
+      "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Senate sends college sports overhaul bill to Trump's desk",
-      "meta": "Politics · December 20",
-      "url": "https://www.politico.com/news/2026/12/20/senate-college-sports-bill-vote-01222032"
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "meta": "Education · today",
+      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Politics · ProPublica",
-      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
+      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
     }
   ],
   "stats": {
