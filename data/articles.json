@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:46:07.974Z",
+  "updated": "2026-12-20T03:45:28.907Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -16,22 +16,22 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Immigration · today",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Education · today",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Democrats plan crackdown on prediction-market trading, sexual misconduct in new House rules",
-      "meta": "Congress · today",
-      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-democrats-rules-01221045"
+      "headline": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting"
     }
   ],
   "stats": {
