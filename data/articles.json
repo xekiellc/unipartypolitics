@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-20T12:46:09.818Z",
+  "updated": "2026-12-20T15:45:29.636Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Senate wraps up year leaving defense priorities behind",
-    "dek": "Bipartisan gridlock prevents passage of key defense legislation as Senate concludes final votes.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Senate passes college sports overhaul with bipartisan compromise",
+    "dek": "Democrats and Republicans unite on NCAA reform, raising questions about whose interests are truly served.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "Politico"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 4,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
       "meta": "Immigration · today",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
-      "id": 2,
+      "id": 11,
       "category": "betrayal",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Education · today",
-      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
+      "headline": "Senate sends college sports overhaul bill to Trump's desk",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/news/2026/12/20/senate-college-sports-bill-vote-01222032"
     },
     {
-      "id": 3,
+      "id": 12,
       "category": "betrayal",
       "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-      "meta": "Congress · today",
+      "meta": "Corporate influence · today",
       "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
     }
   ],
