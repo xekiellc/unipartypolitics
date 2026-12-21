@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T00:46:07.121Z",
+  "updated": "2026-12-21T03:45:27.966Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan surveillance expansion exposed as classified opinions reveal systemic domestic spying abuses both parties enabled.",
+    "dek": "Bipartisan surveillance expansion exposed as classified opinions reveal systemic abuses of domestic spying powers.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -16,22 +16,22 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Politics · today",
+      "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "meta": "Education · ProPublica",
+      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
+      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
+      "meta": "Corporate influence · Politico",
+      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
     }
   ],
   "stats": {
