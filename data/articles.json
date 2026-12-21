@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-21T12:46:06.783Z",
+  "updated": "2026-12-21T15:45:28.001Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan surveillance expansion exposed as classified opinions reveal systemic domestic spying abuses ignored by both parties.",
-    "votes_r": 38,
-    "votes_d": 34,
-    "votes_yes": 72,
-    "votes_no": 25,
+    "dek": "Bipartisan oversight reveals systemic surveillance abuses that both parties enabled through years of FISA court secrecy.",
     "source": "The Intercept"
   },
   "articles": [
@@ -27,11 +23,11 @@
       "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/"
     },
     {
-      "id": 12,
+      "id": 5,
       "category": "betrayal",
-      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-      "meta": "Corporate Influence · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+      "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
+      "meta": "Military Justice · The Intercept",
+      "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     }
   ],
   "stats": {
