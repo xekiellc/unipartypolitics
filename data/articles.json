@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-21T03:45:27.966Z",
+  "updated": "2026-12-21T06:46:04.058Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan surveillance expansion exposed as classified opinions reveal systemic abuses of domestic spying powers.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "dek": "Bipartisan oversight finally reveals systemic surveillance abuses that both parties enabled for years.",
+    "votes_r": 34,
+    "votes_d": 31,
+    "votes_yes": 65,
+    "votes_no": 12,
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 4,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "Immigration · ProPublica",
+      "meta": "States · today",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "Education · ProPublica",
-      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
+      "id": 12,
+      "category": "corruption",
+      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-      "meta": "Corporate influence · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+      "category": "overreach",
+      "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+      "meta": "States · today",
+      "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     }
   ],
   "stats": {
