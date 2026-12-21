@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T15:45:28.001Z",
+  "updated": "2026-12-21T18:46:24.079Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan oversight reveals systemic surveillance abuses that both parties enabled through years of FISA court secrecy.",
+    "dek": "Bipartisan oversight finally reveals classified surveillance abuses that both parties allowed to continue unchecked.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,21 +12,21 @@
       "id": 1,
       "category": "betrayal",
       "headline": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
-      "meta": "Corruption · ProPublica",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools"
     },
     {
       "id": 7,
       "category": "betrayal",
       "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-      "meta": "Surveillance · The Intercept",
+      "meta": "Politics · The Intercept",
       "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/"
     },
     {
       "id": 5,
       "category": "betrayal",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Military Justice · The Intercept",
+      "meta": "Politics · The Intercept",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     }
   ],
