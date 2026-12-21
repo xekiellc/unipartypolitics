@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21T06:46:04.058Z",
+  "updated": "2026-12-21T09:45:28.371Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan oversight finally reveals systemic surveillance abuses that both parties enabled for years.",
-    "votes_r": 34,
-    "votes_d": 31,
-    "votes_yes": 65,
-    "votes_no": 12,
+    "dek": "Bipartisan surveillance expansion exposed as classified opinions reveal systemic abuses of domestic spying powers.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "The Intercept"
   },
   "articles": [
@@ -16,21 +16,21 @@
       "id": 4,
       "category": "betrayal",
       "headline": "Utah Leaders Promised a Refuge for Immigrants. They've Aided Trump's Mass Deportation Effort.",
-      "meta": "States · today",
+      "meta": "Immigration · today",
       "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention"
     },
     {
       "id": 12,
-      "category": "corruption",
+      "category": "betrayal",
       "headline": "House sets Monday votes on chip export controls amid Nvidia scandal",
-      "meta": "Congress · today",
+      "meta": "Technology · today",
       "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
     },
     {
       "id": 3,
-      "category": "overreach",
+      "category": "betrayal",
       "headline": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
-      "meta": "States · today",
+      "meta": "Education · today",
       "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education"
     }
   ],
