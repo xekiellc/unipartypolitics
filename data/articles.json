@@ -1,40 +1,37 @@
 {
-  "updated": "2026-12-22T18:46:26.797Z",
+  "updated": "2026-12-22T21:45:28.102Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan pressure reveals systemic surveillance abuses that both parties enabled through decades of FISA reauthorizations.",
-    "source": "The Intercept"
+    "headline": "Congress Passes Funding to Help Protect Against SNAP Theft",
+    "dek": "Bipartisan support masks systemic failures in benefit program oversight and implementation.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
+    "source": "ProPublica"
   },
   "articles": [
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Watch: Pete Hegseth Bet on \"Maximum Lethality.\" Hundreds of Civilians Have Died in U.S. Military Strikes.",
-      "meta": "Defense · ProPublica",
-      "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained"
-    },
-    {
-      "id": 7,
+      "id": 1,
       "category": "betrayal",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Military Justice · The Intercept",
+      "meta": "Military Justice · today",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     },
     {
-      "id": 5,
+      "id": 2,
       "category": "betrayal",
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "meta": "Defense · The Intercept",
-      "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
+      "headline": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients",
+      "meta": "Criminal Justice · today",
+      "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better.",
-      "meta": "Justice System · ProPublica",
-      "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact"
+      "headline": "Raskin to investigate Trump's foreign payments after hosting G20 summit at Doral",
+      "meta": "Presidential Corruption · today",
+      "url": "https://www.politico.com/live-updates/2026/12/22/congress/raskin-wants-answers-on-g20-summit-01223737"
     }
   ],
   "stats": {
