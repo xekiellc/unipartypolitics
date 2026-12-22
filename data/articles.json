@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-22T00:46:19.258Z",
+  "updated": "2026-12-22T03:45:29.163Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan pressure reveals systemic surveillance overreach with limited accountability across administrations.",
+    "dek": "Bipartisan oversight finally exposed years of classified surveillance overreach with minimal accountability.",
+    "votes_r": 34,
+    "votes_d": 31,
+    "votes_yes": 65,
+    "votes_no": 8,
     "source": "The Intercept"
   },
   "articles": [
@@ -17,16 +21,16 @@
     },
     {
       "id": 2,
-      "category": "betrayal",
+      "category": "accountability",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Accountability · The Intercept",
+      "meta": "Military Justice · The Intercept",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "House unanimously sends chip export curbs to Trump",
-      "meta": "Bipartisan · Politico",
+      "meta": "Corporate Favoritism · Politico",
       "url": "https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279"
     }
   ],
