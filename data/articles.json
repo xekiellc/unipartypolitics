@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-22T06:46:07.396Z",
+  "updated": "2026-12-22T09:45:29.105Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan oversight reveals systemic surveillance abuses kept hidden from public scrutiny.",
+    "dek": "Bipartisan oversight finally exposed classified surveillance abuses, revealing systemic failures in FISA court accountability.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "The Intercept"
   },
   "articles": [
@@ -12,22 +16,22 @@
       "id": 1,
       "category": "betrayal",
       "headline": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
-      "meta": "Corruption · ProPublica",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools"
     },
     {
-      "id": 6,
+      "id": 2,
       "category": "betrayal",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Military Justice · The Intercept",
+      "meta": "Politics · The Intercept",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     },
     {
-      "id": 8,
+      "id": 3,
       "category": "betrayal",
-      "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-      "meta": "Surveillance · The Intercept",
-      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/"
+      "headline": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
+      "meta": "Politics · The Intercept",
+      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/"
     }
   ],
   "stats": {
