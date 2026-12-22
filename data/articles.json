@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-22T03:45:29.163Z",
+  "updated": "2026-12-22T06:46:07.396Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-    "dek": "Bipartisan oversight finally exposed years of classified surveillance overreach with minimal accountability.",
-    "votes_r": 34,
-    "votes_d": 31,
-    "votes_yes": 65,
-    "votes_no": 8,
+    "dek": "Bipartisan oversight reveals systemic surveillance abuses kept hidden from public scrutiny.",
     "source": "The Intercept"
   },
   "articles": [
@@ -20,18 +16,18 @@
       "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools"
     },
     {
-      "id": 2,
-      "category": "accountability",
+      "id": 6,
+      "category": "betrayal",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
       "meta": "Military Justice · The Intercept",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     },
     {
-      "id": 3,
+      "id": 8,
       "category": "betrayal",
-      "headline": "House unanimously sends chip export curbs to Trump",
-      "meta": "Corporate Favoritism · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279"
+      "headline": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
+      "meta": "Surveillance · The Intercept",
+      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/"
     }
   ],
   "stats": {
