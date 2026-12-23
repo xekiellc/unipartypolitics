@@ -1,36 +1,39 @@
 {
-  "updated": "2026-12-23T09:45:28.017Z",
+  "updated": "2026-12-23T12:46:15.253Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Congress Passes Funding to Help Protect Against SNAP Theft",
-    "dek": "Bipartisan agreement on benefits security measure shows occasional cooperation, but broader corruption patterns persist across party lines.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
-    "source": "ProPublica"
+    "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
+    "dek": "Military justice system shows systemic bias in sentencing, revealing institutional failure across administrations.",
+    "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Corruption · ProPublica",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Immigration · ProPublica",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Accountability · The Intercept",
-      "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
+      "category": "corruption",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Money in Politics · ProPublica",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     },
     {
       "id": 3,
       "category": "betrayal",
+      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
+      "meta": "Military · The Intercept",
+      "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
+    },
+    {
+      "id": 4,
+      "category": "corruption",
       "headline": "Raskin to investigate Trump's foreign payments after hosting G20 summit at Doral",
-      "meta": "Oversight · Politico",
+      "meta": "Congress · Politico",
       "url": "https://www.politico.com/live-updates/2026/12/22/congress/raskin-wants-answers-on-g20-summit-01223737"
     }
   ],
