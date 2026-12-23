@@ -1,40 +1,33 @@
 {
-  "updated": "2026-12-23T12:46:15.253Z",
+  "updated": "2026-12-23T15:45:27.544Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-    "dek": "Military justice system shows systemic bias in sentencing, revealing institutional failure across administrations.",
+    "dek": "Military justice system shows systemic bias in sentencing, implicating oversight failures across administrations.",
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+      "headline": "Capitol agenda: Warren pitches Senate ethics shake-up",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767"
     },
     {
       "id": 2,
-      "category": "corruption",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Money in Politics · ProPublica",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+      "category": "betrayal",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "meta": "Military · The Intercept",
+      "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
-    },
-    {
-      "id": 4,
-      "category": "corruption",
-      "headline": "Raskin to investigate Trump's foreign payments after hosting G20 summit at Doral",
-      "meta": "Congress · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/22/congress/raskin-wants-answers-on-g20-summit-01223737"
     }
   ],
   "stats": {
