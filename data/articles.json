@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T21:45:28.102Z",
+  "updated": "2026-12-23T00:46:13.633Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Passes Funding to Help Protect Against SNAP Theft",
-    "dek": "Bipartisan support masks systemic failures in benefit program oversight and implementation.",
+    "dek": "Bipartisan agreement on benefits security reveals systemic neglect of program integrity across administrations.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -13,24 +13,24 @@
   },
   "articles": [
     {
-      "id": 1,
+      "id": 0,
+      "category": "betrayal",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Corruption · ProPublica",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+    },
+    {
+      "id": 8,
       "category": "betrayal",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Military Justice · today",
+      "meta": "Military Justice · The Intercept",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     },
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients",
-      "meta": "Criminal Justice · today",
-      "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact"
-    },
-    {
-      "id": 3,
+      "id": 12,
       "category": "betrayal",
       "headline": "Raskin to investigate Trump's foreign payments after hosting G20 summit at Doral",
-      "meta": "Presidential Corruption · today",
+      "meta": "Conflict of Interest · Politico",
       "url": "https://www.politico.com/live-updates/2026/12/22/congress/raskin-wants-answers-on-g20-summit-01223737"
     }
   ],
