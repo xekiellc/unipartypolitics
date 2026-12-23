@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T03:45:27.465Z",
+  "updated": "2026-12-23T06:46:12.146Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Congress Passes Funding to Help Protect Against SNAP Theft",
-    "dek": "Bipartisan agreement on benefits security shows both parties can align on oversight issues.",
+    "dek": "Bipartisan agreement on benefits fraud prevention while systemic vulnerabilities persist across federal programs.",
     "votes_r": 0,
     "votes_d": 0,
     "votes_yes": 0,
@@ -13,24 +13,31 @@
   },
   "articles": [
     {
-      "id": 0,
+      "id": 1,
       "category": "betrayal",
       "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
       "meta": "Corruption · ProPublica",
       "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     },
     {
-      "id": 8,
+      "id": 2,
+      "category": "betrayal",
+      "headline": "Watch: Pete Hegseth Bet on \"Maximum Lethality.\" Hundreds of Civilians Have Died in U.S. Military Strikes.",
+      "meta": "Accountability · ProPublica",
+      "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained"
+    },
+    {
+      "id": 3,
       "category": "betrayal",
       "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "meta": "Military Justice · The Intercept",
+      "meta": "Accountability · The Intercept",
       "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/"
     },
     {
-      "id": 12,
+      "id": 4,
       "category": "betrayal",
       "headline": "Raskin to investigate Trump's foreign payments after hosting G20 summit at Doral",
-      "meta": "Presidential Conflicts · Politico",
+      "meta": "Corruption · Politico",
       "url": "https://www.politico.com/live-updates/2026/12/22/congress/raskin-wants-answers-on-g20-summit-01223737"
     }
   ],
