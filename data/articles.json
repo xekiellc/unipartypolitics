@@ -1,40 +1,37 @@
 {
-  "updated": "2026-12-24T18:46:04.725Z",
+  "updated": "2026-12-24T21:45:27.700Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Classified surveillance abuses hidden from public while administration pushes to expand controversial powers.",
+    "dek": "Executive branch concealed surveillance abuses while advancing expanded powers with bipartisan support.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Corruption · ProPublica",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+      "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "meta": "Immigration · ProPublica",
+      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Government Secrecy · The Intercept",
+      "meta": "Classified · The Intercept",
       "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "meta": "Corporate Influence · The Intercept",
+      "meta": "New York · The Intercept",
       "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "meta": "Abuse of Power · The Intercept",
-      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
     }
   ],
   "stats": {
