@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T12:46:14.978Z",
+  "updated": "2026-12-24T15:45:27.388Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Bipartisan surveillance expansion continues despite documented violations and lack of accountability from either party.",
+    "dek": "Executive branch concealed surveillance abuses while advocating for expanded powers, revealing bipartisan failure to check government overreach.",
     "source": "The Intercept"
   },
   "articles": [
@@ -18,16 +18,16 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "meta": "Investigation · The Intercept",
-      "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
+      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
+      "meta": "Government Secrecy · The Intercept",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Investigation · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "meta": "Civil Liberties · The Intercept",
+      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
     }
   ],
   "stats": {
