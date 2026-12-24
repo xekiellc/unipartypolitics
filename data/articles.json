@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T15:45:27.388Z",
+  "updated": "2026-12-24T18:46:04.725Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Executive branch concealed surveillance abuses while advocating for expanded powers, revealing bipartisan failure to check government overreach.",
+    "dek": "Classified surveillance abuses hidden from public while administration pushes to expand controversial powers.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,7 +12,7 @@
       "id": 1,
       "category": "betrayal",
       "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Investigation · ProPublica",
+      "meta": "Corruption · ProPublica",
       "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     },
     {
@@ -25,8 +25,15 @@
     {
       "id": 3,
       "category": "betrayal",
+      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+      "meta": "Corporate Influence · The Intercept",
+      "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
       "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "meta": "Civil Liberties · The Intercept",
+      "meta": "Abuse of Power · The Intercept",
       "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
     }
   ],
