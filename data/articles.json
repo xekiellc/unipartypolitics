@@ -1,37 +1,33 @@
 {
-  "updated": "2026-12-24T09:45:27.491Z",
+  "updated": "2026-12-24T12:46:14.978Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Governor Hochul Guts Data Center Moratorium Under Industry Pressure",
-    "dek": "Democratic governor reverses environmental protection pledge as corporate interests override constituent concerns.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+    "dek": "Bipartisan surveillance expansion continues despite documented violations and lack of accountability from either party.",
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "meta": "Civil Liberties · today",
-      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Investigation · ProPublica",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "meta": "Defense · today",
-      "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
+      "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+      "meta": "Investigation · The Intercept",
+      "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Capitol Agenda: Warren Pitches Senate Ethics Shake-Up",
-      "meta": "Congress · today",
-      "url": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767"
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Investigation · ProPublica",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ],
   "stats": {
