@@ -1,44 +1,37 @@
 {
-  "updated": "2026-12-24T00:46:11.655Z",
+  "updated": "2026-12-24T03:45:27.393Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Governor Hochul Guts Data Center Moratorium Under Industry Pressure",
-    "dek": "Democratic governor reverses environmental protection as corporate interests override constituent concerns.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "headline": "Governor Hochul gutts data center moratorium despite environmental promises",
+    "dek": "Democratic leader abandons climate commitments under corporate pressure, exposing party divide on environmental protection.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Politics · ProPublica",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "meta": "Civil Liberties · today",
+      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "meta": "Politics · The Intercept",
-      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
+      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
+      "meta": "Defense · today",
+      "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "Capitol agenda: Warren pitches Senate ethics shake-up",
-      "meta": "Politics · Politico",
+      "meta": "Congress · today",
       "url": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Politics · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ],
   "stats": {
