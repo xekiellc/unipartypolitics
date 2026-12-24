@@ -1,37 +1,44 @@
 {
-  "updated": "2026-12-24T03:45:27.393Z",
+  "updated": "2026-12-24T06:46:04.477Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Governor Hochul gutts data center moratorium despite environmental promises",
-    "dek": "Democratic leader abandons climate commitments under corporate pressure, exposing party divide on environmental protection.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "headline": "Governor Hochul Abandons Data Center Moratorium Under Industry Pressure",
+    "dek": "Democratic governor reverses environmental protection pledge, demonstrating how both parties bow to corporate interests over constituents.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "meta": "Civil Liberties · today",
+      "headline": "NYPD Launches Terrorism Investigation Over Protest Banner at Parade",
+      "meta": "Civil liberties · today",
       "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "meta": "Defense · today",
-      "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
+      "headline": "Secret Mar-a-Lago Meetings: Trump Officials Plan Cuba Regime Change",
+      "meta": "Foreign policy · yesterday",
+      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Capitol agenda: Warren pitches Senate ethics shake-up",
-      "meta": "Congress · today",
-      "url": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767"
+      "headline": "Crypto Wallets Reveal Hundreds of Millions Funneled to Trump and His Sons",
+      "meta": "Financial corruption · today",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "Navy Mental Health Crisis Leaves Sailors Suffering Without Support",
+      "meta": "Military accountability · yesterday",
+      "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/"
     }
   ],
   "stats": {
