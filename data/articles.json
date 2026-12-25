@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T06:46:03.213Z",
+  "updated": "2026-12-25T09:45:27.233Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Executive branch concealed surveillance abuses while advancing expanded powers with bipartisan support.",
+    "dek": "Executive branch concealed civil liberties abuses while advocating for expanded surveillance powers with bipartisan support.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -23,14 +23,14 @@
       "id": 2,
       "category": "betrayal",
       "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Classified · The Intercept",
+      "meta": "Intelligence · The Intercept",
       "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "meta": "New York Politics · The Intercept",
+      "meta": "New York · The Intercept",
       "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
     }
   ]
