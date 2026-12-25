@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:45:27.700Z",
+  "updated": "2026-12-25T00:46:08.496Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -16,21 +16,21 @@
       "id": 1,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "meta": "Immigration · ProPublica",
+      "meta": "Immigration · Investigation",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Classified · The Intercept",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
+      "category": "corruption",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Money · Investigation",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     },
     {
       "id": 3,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "meta": "New York · The Intercept",
+      "meta": "New York · Policy",
       "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
     }
   ],
