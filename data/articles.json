@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T15:45:27.893Z",
+  "updated": "2026-12-25T18:46:10.754Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Administration concealed surveillance abuses while advocating for expanded surveillance powers, exemplifying bipartisan failure to constrain intelligence overreach.",
+    "dek": "Administration concealed surveillance abuses while advocating for expanded powers, revealing bipartisan pattern of prioritizing surveillance over civil liberties.",
     "source": "The Intercept"
   },
   "articles": [
@@ -19,7 +19,7 @@
       "id": 2,
       "category": "betrayal",
       "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Intelligence · The Intercept",
+      "meta": "Government Secrecy · The Intercept",
       "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
@@ -31,8 +31,8 @@
     },
     {
       "id": 4,
-      "category": "corruption",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains 'Incalculable'",
+      "category": "betrayal",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
       "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
