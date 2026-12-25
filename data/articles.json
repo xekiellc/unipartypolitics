@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T18:46:10.754Z",
+  "updated": "2026-12-25T21:45:27.374Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Administration concealed surveillance abuses while advocating for expanded powers, revealing bipartisan pattern of prioritizing surveillance over civil liberties.",
+    "dek": "Administration concealed surveillance abuses while advocating for expanded powers under FISA.",
     "source": "The Intercept"
   },
   "articles": [
@@ -18,23 +18,23 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Government Secrecy · The Intercept",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Immigration · ProPublica",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     },
     {
       "id": 3,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Garcia, Justice Department spar over release of Epstein files",
       "meta": "Justice · Politico",
       "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
     },
     {
       "id": 4,
-      "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+      "category": "corruption",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Money · ProPublica",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     }
   ]
 }
