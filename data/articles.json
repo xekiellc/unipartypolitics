@@ -1,31 +1,38 @@
 {
-  "updated": "2026-12-25T12:46:11.027Z",
+  "updated": "2026-12-25T15:45:27.893Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Bipartisan surveillance expansion continues despite documented violations and lack of accountability from either party.",
+    "dek": "Administration concealed surveillance abuses while advocating for expanded surveillance powers, exemplifying bipartisan failure to constrain intelligence overreach.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 0,
+      "id": 1,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
       "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
-      "id": 9,
+      "id": 2,
       "category": "betrayal",
-      "headline": "\"I Just See Cover-Up Here\": Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-      "meta": "Surveillance · The Intercept",
-      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/"
+      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
+      "meta": "Intelligence · The Intercept",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "headline": "Garcia, Justice Department spar over release of Epstein files",
+      "meta": "Justice · Politico",
+      "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
+    },
+    {
+      "id": 4,
+      "category": "corruption",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains 'Incalculable'",
       "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
