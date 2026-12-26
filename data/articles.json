@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T12:46:16.906Z",
+  "updated": "2026-12-26T15:45:26.788Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-    "dek": "Outgoing lawmakers from both parties expedited controversial permits and tax breaks for AI facilities after electoral losses, prioritizing corporate interests over constituent input.",
+    "dek": "Departing lawmakers from both parties fast-track controversial permits and tax breaks before leaving office, prioritizing corporate interests over public scrutiny.",
     "source": "The Intercept"
   },
   "articles": [
@@ -19,22 +19,22 @@
       "id": 2,
       "category": "betrayal",
       "headline": "Garcia, Justice Department spar over release of Epstein files",
-      "meta": "Justice Department · Politico",
+      "meta": "Justice · Politico",
       "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
     },
     {
       "id": 3,
-      "category": "corruption",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+      "category": "betrayal",
+      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
+      "meta": "Accountability · The Intercept",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
       "id": 4,
-      "category": "corruption",
-      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Intelligence · The Intercept",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
+      "category": "betrayal",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Enforcement · ProPublica",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ]
 }
