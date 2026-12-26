@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:45:26.788Z",
+  "updated": "2026-12-26T18:46:01.268Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
@@ -26,14 +26,14 @@
       "id": 3,
       "category": "betrayal",
       "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
-      "meta": "Accountability · The Intercept",
+      "meta": "Classified · The Intercept",
       "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     },
     {
       "id": 4,
       "category": "betrayal",
       "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Enforcement · ProPublica",
+      "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ]
