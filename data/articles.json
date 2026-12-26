@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T00:46:07.048Z",
+  "updated": "2026-12-26T03:45:27.651Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Administration concealed surveillance abuses while advocating for expanded powers under bipartisan support.",
+    "dek": "Administration concealed surveillance abuses while advocating for expanded powers under FISA.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,36 +12,22 @@
       "id": 1,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "meta": "Government accountability · ProPublica",
+      "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
       "id": 2,
-      "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Immigration enforcement · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
-    },
-    {
-      "id": 3,
       "category": "corruption",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Financial ties · ProPublica",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
       "headline": "Garcia, Justice Department spar over release of Epstein files",
-      "meta": "Transparency issues · Politico",
+      "meta": "Justice · Politico",
       "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
     },
     {
-      "id": 5,
-      "category": "corruption",
-      "headline": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
-      "meta": "Labor violations · The Intercept",
-      "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/"
+      "id": 3,
+      "category": "betrayal",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Immigration · ProPublica",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ]
 }
