@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T03:45:27.651Z",
+  "updated": "2026-12-26T06:46:17.201Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-    "dek": "Administration concealed surveillance abuses while advocating for expanded powers under FISA.",
+    "dek": "Administration concealed surveillance abuses while advocating for expanded federal powers, demonstrating bipartisan pattern of prioritizing security apparatus over constitutional protections.",
     "source": "The Intercept"
   },
   "articles": [
@@ -19,15 +19,22 @@
       "id": 2,
       "category": "corruption",
       "headline": "Garcia, Justice Department spar over release of Epstein files",
-      "meta": "Justice · Politico",
+      "meta": "Politics · Politico",
       "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "category": "corruption",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains Incalculable",
       "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+    },
+    {
+      "id": 4,
+      "category": "corruption",
+      "headline": "The CIA Still Doesn't Want You to Know About What It Did in Mexico",
+      "meta": "Government · The Intercept",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/"
     }
   ]
 }
