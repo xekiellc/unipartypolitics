@@ -1,37 +1,47 @@
 {
-  "updated": "2026-12-27T12:46:13.875Z",
+  "updated": "2026-12-27T15:45:28.795Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-    "dek": "Departing legislators from both parties fast-track controversial permits and tax breaks before leaving office, prioritizing corporate interests over public scrutiny.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Departing lawmakers from both parties expedited corporate-friendly permits and tax breaks in final days before leaving office, prioritizing special interests over constituent welfare.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 0,
-      "category": "betrayal",
-      "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
-    },
-    {
       "id": 1,
       "category": "betrayal",
-      "headline": "Garcia, Justice Department spar over release of Epstein files",
-      "meta": "Justice · Politico",
-      "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
+      "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "meta": "Immigration · Investigation",
+      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
       "id": 2,
       "category": "betrayal",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Immigration · Analysis",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+    },
+    {
+      "id": 3,
+      "category": "corruption",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Money in Politics · Investigation",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Surveillance · The Intercept",
+      "meta": "Surveillance · Rights",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
+    },
+    {
+      "id": 5,
+      "category": "corruption",
+      "headline": "Garcia, Justice Department spar over release of Epstein files",
+      "meta": "Justice · Accountability",
+      "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
     }
   ]
 }
