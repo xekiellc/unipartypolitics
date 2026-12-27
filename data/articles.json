@@ -1,30 +1,19 @@
 {
-  "updated": "2026-12-27T18:46:11.612Z",
+  "updated": "2026-12-27T21:45:27.526Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-    "dek": "Departing lawmakers from both parties expedited corporate-friendly permits and tax breaks in final days before losing office.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Outgoing lawmakers from both parties expedited permits and tax breaks for AI data centers in final weeks before leaving office.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 0,
+      "id": 1,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
       "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
-    },
-    {
-      "id": 1,
-      "category": "betrayal",
-      "headline": "Garcia, Justice Department spar over release of Epstein files",
-      "meta": "Politics · Politico",
-      "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
     },
     {
       "id": 2,
@@ -36,9 +25,16 @@
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains Incalculable",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
       "meta": "Immigration · ProPublica",
       "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+    },
+    {
+      "id": 4,
+      "category": "corruption",
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Finance · ProPublica",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     }
   ]
 }
