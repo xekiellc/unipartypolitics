@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T00:46:24.697Z",
+  "updated": "2026-12-28T03:45:29.494Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-    "dek": "Outgoing lawmakers from both parties expedited permits and tax breaks for AI data centers in final weeks, prioritizing corporate interests over public scrutiny.",
+    "dek": "Outgoing lawmakers from both parties expedited corporate-friendly permits and tax breaks in final days before leaving office.",
     "source": "The Intercept"
   },
   "articles": [
@@ -17,7 +17,7 @@
     },
     {
       "id": 2,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
       "meta": "Surveillance · The Intercept",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
@@ -33,7 +33,7 @@
       "id": 4,
       "category": "betrayal",
       "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Immigration · ProPublica",
+      "meta": "Government Accountability · ProPublica",
       "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ]
