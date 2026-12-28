@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T06:46:07.348Z",
+  "updated": "2026-12-28T09:45:28.848Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-    "dek": "Outgoing lawmakers from both parties expedited permits and tax breaks for AI data centers in final days before leaving office, prioritizing corporate interests over constituency needs.",
+    "dek": "Outgoing lawmakers from both parties fast-tracked controversial permits and tax breaks before leaving office, prioritizing corporate interests over public scrutiny.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,29 +12,36 @@
       "id": 1,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "meta": "Immigration · ProPublica",
+      "meta": "Politics · ProPublica",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
       "id": 2,
       "category": "corruption",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Surveillance · The Intercept",
+      "meta": "Politics · The Intercept",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
+      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
     },
     {
       "id": 4,
       "category": "corruption",
-      "headline": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-      "meta": "Money in Politics · ProPublica",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+      "headline": "Garcia, Justice Department spar over release of Epstein files",
+      "meta": "Politics · Politico",
+      "url": "https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058"
+    },
+    {
+      "id": 5,
+      "category": "betrayal",
+      "headline": "One Year Later, the Devastation Dealt by ICE's Operation Metro Surge Remains \"Incalculable\"",
+      "meta": "Politics · ProPublica",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation"
     }
   ]
 }
