@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T18:46:04.424Z",
+  "updated": "2026-12-29T21:45:28.824Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
-    "dek": "Democrats announce procedural action while some members defend military intervention, showing party division on executive power.",
+    "dek": "Democrats announce procedural action while some members defend military intervention, showing partisan divisions overshadow accountability.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -16,21 +16,28 @@
       "id": 1,
       "category": "betrayal",
       "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · Dec 28",
+      "meta": "Politics · today",
       "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-      "meta": "Politics · Dec 28",
-      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
+      "headline": "Hakeem Jeffries announces Cuba war powers action next week in the House",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822"
     },
     {
       "id": 3,
-      "category": "surveillance",
+      "category": "betrayal",
+      "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Security · Dec 27",
+      "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
     }
   ]
