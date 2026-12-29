@@ -1,32 +1,39 @@
 {
-  "updated": "2026-12-29T12:46:15.281Z",
+  "updated": "2026-12-29T15:45:28.528Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-    "dek": "Democrats split on response to military action, with some defending strikes while others focus on procedural concerns rather than unified opposition.",
+    "dek": "Democrats split on how to challenge military action rather than presenting unified opposition to unauthorized strikes.",
     "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 7,
+      "category": "betrayal",
+      "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
+      "meta": "Politics · Today",
+      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
+    },
+    {
+      "id": 10,
       "category": "betrayal",
       "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · today",
+      "meta": "Politics · Today",
       "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     },
     {
-      "id": 2,
+      "id": 9,
       "category": "betrayal",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Politics · today",
+      "meta": "Politics · Today",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
     },
     {
-      "id": 3,
+      "id": 4,
       "category": "betrayal",
       "headline": "Trump Promised to \"Take Good Care\" of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-      "meta": "Politics · today",
+      "meta": "Politics · Today",
       "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation"
     }
   ]
