@@ -1,40 +1,37 @@
 {
-  "updated": "2026-12-29T15:45:28.528Z",
+  "updated": "2026-12-29T18:46:04.424Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-    "dek": "Democrats split on how to challenge military action rather than presenting unified opposition to unauthorized strikes.",
-    "source": "The Intercept"
+    "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+    "dek": "Democrats announce procedural action while some members defend military intervention, showing party division on executive power.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
+    "source": "Politico"
   },
   "articles": [
     {
-      "id": 7,
-      "category": "betrayal",
-      "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-      "meta": "Politics · Today",
-      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
-    },
-    {
-      "id": 10,
+      "id": 1,
       "category": "betrayal",
       "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · Today",
+      "meta": "Politics · Dec 28",
       "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     },
     {
-      "id": 9,
+      "id": 2,
       "category": "betrayal",
-      "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Politics · Today",
-      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
+      "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
+      "meta": "Politics · Dec 28",
+      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
     },
     {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "Trump Promised to \"Take Good Care\" of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-      "meta": "Politics · Today",
-      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation"
+      "id": 3,
+      "category": "surveillance",
+      "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
+      "meta": "Security · Dec 27",
+      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
     }
   ]
 }
