@@ -1,39 +1,40 @@
 {
-  "updated": "2026-12-29T06:45:59.670Z",
+  "updated": "2026-12-29T09:45:28.801Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-    "dek": "Democrats split on response to military action, with some defending strikes while leadership focuses on procedural objections rather than unified opposition.",
-    "source": "The Intercept"
+    "dek": "Democrats focus on procedural objections rather than unified opposition to military action, exposing partisan gridlock over national security.",
+    "source": "The Intercept",
+    "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
       "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-      "meta": "Politics · today",
+      "meta": "Government oversight · Dec 26",
       "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Politics · today",
+      "meta": "Civil liberties · Dec 27",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "meta": "Politics · today",
+      "meta": "Government accountability · ProPublica",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
     },
     {
       "id": 4,
       "category": "betrayal",
       "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · today",
+      "meta": "Politics · Dec 28",
       "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     }
   ]
