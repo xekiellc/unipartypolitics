@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T00:46:25.007Z",
+  "updated": "2026-12-29T03:45:28.019Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-    "dek": "While facing military action, Democratic leadership focuses on procedural complaints rather than substantive opposition or oversight.",
+    "dek": "While addressing military action, Democratic leadership focused on procedural complaints rather than substantive policy opposition, revealing bipartisan dysfunction.",
     "source": "The Intercept"
   },
   "articles": [
@@ -12,22 +12,29 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-      "meta": "Government · Dec 26",
+      "meta": "Government · today",
       "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "meta": "Surveillance · Dec 27",
+      "meta": "Civil Liberties · today",
       "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "meta": "Government Accountability · Today",
+      "meta": "Government Accountability · today",
       "url": "https://www.propublica.org/article/american-citizens-ice-detention-update"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     }
   ]
 }
