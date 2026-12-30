@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T12:46:05.674Z",
+  "updated": "2026-12-30T15:45:28.061Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House Dems and Republicans divided on Cuba war powers vote",
-    "dek": "Democrats call for war powers rebuke while rare bipartisan cracks emerge on military intervention oversight.",
+    "headline": "House Dems and Republicans divided on Cuba war powers — with rare bipartisan cracks",
+    "dek": "While most Democrats oppose Trump's Cuba strikes, some Republicans and at least one Democrat defend the military action, exposing party fractures on executive power.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -15,23 +15,23 @@
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · ProPublica",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
+      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
+      "meta": "Politics · Dec 28",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     },
     {
       "id": 2,
-      "category": "corruption",
-      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-      "meta": "Military · The Intercept",
-      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
+      "category": "betrayal",
+      "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+      "meta": "Politics · Dec 29",
+      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+      "category": "corruption",
+      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
+      "meta": "Investigation · ProPublica",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     }
   ]
 }
