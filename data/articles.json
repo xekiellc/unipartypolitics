@@ -1,44 +1,40 @@
 {
-  "updated": "2026-12-29T21:45:28.824Z",
+  "updated": "2026-12-30T00:46:10.522Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
-    "dek": "Democrats announce procedural action while some members defend military intervention, showing partisan divisions overshadow accountability.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
-    "source": "Politico"
+    "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
+    "dek": "Democrats criticize Cuba strikes on procedural grounds rather than uniting on substantive foreign policy concerns, exposing partisan gridlock.",
+    "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
+      "category": "betrayal",
+      "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+    },
+    {
+      "id": 2,
       "category": "betrayal",
       "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
       "meta": "Politics · today",
       "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     },
     {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Hakeem Jeffries announces Cuba war powers action next week in the House",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822"
-    },
-    {
       "id": 3,
       "category": "betrayal",
-      "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
+      "headline": "Trump Promised to \"Take Good Care\" of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
       "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
+      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
+      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
       "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/"
+      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
     }
   ]
 }
