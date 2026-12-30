@@ -1,40 +1,44 @@
 {
-  "updated": "2026-12-30T00:46:10.522Z",
+  "updated": "2026-12-30T03:45:28.884Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
-    "dek": "Democrats criticize Cuba strikes on procedural grounds rather than uniting on substantive foreign policy concerns, exposing partisan gridlock.",
+    "dek": "Rather than unified opposition, Democrats split on response while bipartisan establishment figures debate war powers instead of addressing core policy failures.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
+      "meta": "Defense · today",
+      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+      "headline": "Trump Promised to \"Take Good Care\" of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+      "meta": "Veterans · today",
+      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Trump Promised to \"Take Good Care\" of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation"
+      "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
     },
     {
       "id": 4,
       "category": "betrayal",
-      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-      "meta": "Politics · today",
-      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
+      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
+      "meta": "Congress · today",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     }
   ]
 }
