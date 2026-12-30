@@ -1,37 +1,40 @@
 {
-  "updated": "2026-12-30T06:46:06.973Z",
+  "updated": "2026-12-30T09:45:27.699Z",
   "featured": {
     "category": "betrayal",
-    "kicker": "Both parties fail veterans",
-    "headline": "Trump Promised to 'Take Good Care' of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-    "dek": "Despite campaign promises, VA hospital staffing shortages and poor conditions persist under Republican oversight while Democrats fail to hold administration accountable.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
-    "source": "ProPublica"
+    "kicker": "Both parties fail again",
+    "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
+    "dek": "Instead of unified opposition, Democratic leadership fractured over procedural responses while one party member defended strikes.",
+    "source": "The Intercept"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 9,
       "category": "betrayal",
       "headline": "Top Democrats Respond to Trump's Cuba Attack by Arguing About Procedure",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
     },
     {
-      "id": 2,
+      "id": 11,
+      "category": "betrayal",
+      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "Trump Promised to \"Take Good Care\" of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation"
+    },
+    {
+      "id": 5,
       "category": "betrayal",
       "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
       "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn't Feel Free.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez"
     }
   ]
 }
