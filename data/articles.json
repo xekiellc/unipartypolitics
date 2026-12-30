@@ -1,20 +1,16 @@
 {
-  "updated": "2026-12-30T18:46:04.837Z",
+  "updated": "2026-12-30T21:45:27.363Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-    "dek": "Military leadership failures expose bipartisan oversight breakdown at Guantanamo Bay.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
-    "source": "The Intercept"
+    "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
+    "dek": "Bipartisan security failures revealed in House investigation of January 6 events.",
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
-      "category": "betrayal",
+      "category": "corruption",
       "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
       "meta": "Education · ProPublica",
       "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
@@ -22,16 +18,16 @@
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn't Feel Free.",
-      "meta": "Immigration · ProPublica",
-      "url": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez"
+      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
+      "meta": "Defense · The Intercept",
+      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
     },
     {
       "id": 3,
-      "category": "betrayal",
-      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-      "meta": "Military · The Intercept",
-      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
+      "category": "corruption",
+      "headline": "Selling Access to Trump's Truth Social Appears Unconstitutional, Judge Finds",
+      "meta": "Tech & Politics · The Intercept",
+      "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/"
     }
   ]
 }
