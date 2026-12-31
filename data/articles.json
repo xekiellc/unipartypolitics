@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-31T03:45:27.779Z",
+  "updated": "2026-12-31T06:46:06.158Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Democrat leader boosts lone party member supporting Trump's Cuba strikes",
-    "dek": "Schumer's support for Fetterman on Iran war shows Democratic establishment willing to back hawkish foreign policy positions regardless of party consensus.",
+    "headline": "Democrat and Republican lawmakers split on Cuba war powers vote",
+    "dek": "Party lines fracture as some Democrats defend Trump strikes while leadership moves to rebuke military action.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
     "votes_no": null,
-    "source": "The Intercept"
+    "source": "Politico"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 5,
+      "category": "betrayal",
+      "headline": "\"Are You Kidding Me?\": Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
+      "meta": "Politics · December 30",
+      "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/"
+    },
+    {
+      "id": 12,
+      "category": "betrayal",
+      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
+      "meta": "Politics · December 28",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+    },
+    {
+      "id": 10,
       "category": "betrayal",
       "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-      "meta": "Politics · yesterday",
+      "meta": "Politics · December 30",
       "url": "https://www.politico.com/news/2026/12/30/january-6-house-report-01231031"
-    },
-    {
-      "id": 2,
-      "category": "betrayal",
-      "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-      "meta": "Politics · yesterday",
-      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     }
   ]
 }
