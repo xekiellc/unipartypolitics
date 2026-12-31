@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T09:45:26.982Z",
+  "updated": "2026-12-31T12:46:09.083Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Democrat backs Trump's Cuba strikes while party divides on war powers",
-    "dek": "Rare bipartisan fracture emerges as some Democrats support military action while leadership prepares opposition vote.",
+    "dek": "Rep. Haley Stevens breaks from Democratic caucus to support military action, exposing bipartisan foreign policy splits and inconsistent opposition.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -16,22 +16,22 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-      "meta": "Politics · today",
+      "meta": "Security · today",
       "url": "https://www.politico.com/news/2026/12/30/january-6-house-report-01231031"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · today",
-      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
+      "meta": "Education · today",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Politics · today",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
+      "headline": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
+      "meta": "Law Enforcement · today",
+      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/"
     }
   ]
 }
