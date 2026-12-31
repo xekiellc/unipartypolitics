@@ -1,33 +1,37 @@
 {
-  "updated": "2026-12-30T21:45:27.363Z",
+  "updated": "2026-12-31T00:46:07.047Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-    "dek": "Bipartisan security failures revealed in House investigation of January 6 events.",
-    "source": "Politico"
+    "headline": "Democrat leader boosts lone party member supporting Trump's Cuba strikes",
+    "dek": "Schumer backs Fetterman as only Democrat endorsing military action, exposing party divisions on foreign policy.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
+    "source": "The Intercept"
   },
   "articles": [
     {
       "id": 1,
-      "category": "corruption",
-      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · ProPublica",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
+      "category": "betrayal",
+      "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
+      "meta": "Politics · December 30",
+      "url": "https://www.politico.com/news/2026/12/30/january-6-house-report-01231031"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-      "meta": "Defense · The Intercept",
+      "meta": "Defense · December 29",
       "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
     },
     {
       "id": 3,
-      "category": "corruption",
-      "headline": "Selling Access to Trump's Truth Social Appears Unconstitutional, Judge Finds",
-      "meta": "Tech & Politics · The Intercept",
-      "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/"
+      "category": "betrayal",
+      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
+      "meta": "Education · ProPublica",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     }
   ]
 }
