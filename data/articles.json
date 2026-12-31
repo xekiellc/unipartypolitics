@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T12:46:09.083Z",
+  "updated": "2026-12-31T15:45:27.156Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Democrat backs Trump's Cuba strikes while party divides on war powers",
-    "dek": "Rep. Haley Stevens breaks from Democratic caucus to support military action, exposing bipartisan foreign policy splits and inconsistent opposition.",
+    "headline": "Democrat supports Trump's Cuba strikes while party divided on war powers",
+    "dek": "Rep. Haley Stevens breaks from Democratic caucus to back military action, exposing party fractures on foreign policy oversight.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -16,22 +16,22 @@
       "id": 1,
       "category": "betrayal",
       "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-      "meta": "Security · today",
+      "meta": "Politics · December 30",
       "url": "https://www.politico.com/news/2026/12/30/january-6-house-report-01231031"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · today",
+      "meta": "Accountability · ProPublica",
       "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
-      "meta": "Law Enforcement · today",
-      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/"
+      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
+      "meta": "Politics · December 28",
+      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
     }
   ]
 }
