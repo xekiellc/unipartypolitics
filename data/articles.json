@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T18:46:04.354Z",
+  "updated": "2026-12-31T21:45:28.000Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-    "dek": "Bipartisan security failures exposed in official investigation of January 6th events.",
+    "dek": "Bipartisan security failures exposed in official investigation of Capitol security protocols.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -16,21 +16,21 @@
       "id": 1,
       "category": "betrayal",
       "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · ProPublica",
+      "meta": "Education · today",
       "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     },
     {
       "id": 2,
       "category": "betrayal",
       "headline": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
-      "meta": "Law Enforcement · The Intercept",
+      "meta": "Law Enforcement · today",
       "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why",
-      "meta": "Accountability · The Intercept",
+      "meta": "Justice · today",
       "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
     }
   ]
