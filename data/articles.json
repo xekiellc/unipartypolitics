@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T03:45:26.893Z",
+  "updated": "2027-01-01T06:46:11.050Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-    "dek": "Bipartisan security failures exposed in official investigation of January 6th events.",
+    "dek": "Bipartisan security failures exposed in official investigation of January 6th lapses.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
@@ -30,8 +30,15 @@
       "id": 3,
       "category": "betrayal",
       "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
-      "meta": "Law Enforcement · The Intercept",
+      "meta": "Accountability · The Intercept",
       "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
+    },
+    {
+      "id": 4,
+      "category": "betrayal",
+      "headline": "Jeffries remains noncommittal on preserving China select committee",
+      "meta": "Congress · Politico",
+      "url": "https://www.politico.com/news/2026/12/31/jeffries-china-select-committee-decision-01231784"
     }
   ]
 }
