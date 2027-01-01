@@ -1,44 +1,37 @@
 {
-  "updated": "2027-01-01T06:46:11.050Z",
+  "updated": "2027-01-01T09:45:27.806Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-    "dek": "Bipartisan security failures exposed in official investigation of January 6th lapses.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
+    "dek": "Bipartisan security failures exposed in official investigation of January 6 events.",
+    "votes_r": 0,
+    "votes_d": 0,
+    "votes_yes": 0,
+    "votes_no": 0,
     "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · ProPublica",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
+      "headline": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
+      "meta": "Politics · today",
+      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
-      "meta": "Law Enforcement · The Intercept",
-      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/"
+      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
+      "meta": "Politics · today",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     },
     {
       "id": 3,
       "category": "betrayal",
       "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
-      "meta": "Accountability · The Intercept",
+      "meta": "Politics · today",
       "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
-    },
-    {
-      "id": 4,
-      "category": "betrayal",
-      "headline": "Jeffries remains noncommittal on preserving China select committee",
-      "meta": "Congress · Politico",
-      "url": "https://www.politico.com/news/2026/12/31/jeffries-china-select-committee-decision-01231784"
     }
   ]
 }
