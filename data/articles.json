@@ -1,38 +1,37 @@
 {
-  "updated": "2027-01-01T18:46:09.210Z",
+  "updated": "2027-01-01T21:45:28.440Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-    "dek": "Bipartisan security failures exposed in official investigation of Capitol breach.",
+    "dek": "Bipartisan security failures revealed in official investigation of January 6th events.",
     "votes_r": null,
     "votes_d": null,
     "votes_yes": null,
     "votes_no": null,
-    "source": "Politico",
-    "url": "https://www.politico.com/news/2026/12/30/january-6-house-report-01231031"
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
       "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · ProPublica",
+      "meta": "ProPublica · education",
       "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "The rare Democrat to defend Trump's Cuba strikes: Haley Stevens",
-      "meta": "Politics · Politico",
-      "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+      "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
+      "meta": "The Intercept · accountability",
+      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
-      "meta": "Justice · The Intercept",
-      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
+      "headline": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
+      "meta": "ProPublica · justice",
+      "url": "https://www.propublica.org/article/death-penalty-future-florida-california"
     }
   ]
 }
