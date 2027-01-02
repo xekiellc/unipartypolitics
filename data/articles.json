@@ -1,37 +1,37 @@
 {
-  "updated": "2027-01-02T00:46:04.428Z",
+  "updated": "2027-01-02T03:45:27.737Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
     "headline": "Secret Service shortcuts on Jan. 6 jeopardized Kamala Harris' safety, House GOP report concludes",
-    "dek": "Bipartisan security failures exposed in congressional investigation of January 6th protective measures.",
-    "votes_r": 0,
-    "votes_d": 0,
-    "votes_yes": 0,
-    "votes_no": 0,
+    "dek": "Security failures across administrations reveal systemic bipartisan neglect of protective protocols.",
+    "votes_r": null,
+    "votes_d": null,
+    "votes_yes": null,
+    "votes_no": null,
     "source": "Politico"
   },
   "articles": [
     {
-      "id": 1,
+      "id": 5,
       "category": "betrayal",
-      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
-      "meta": "Education · ProPublica",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
+      "headline": "U.S. and Israel Reignite Iran War With Air Attacks and 'Decapitation Strikes'",
+      "meta": "Foreign Policy · today",
+      "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/"
+    },
+    {
+      "id": 10,
+      "category": "betrayal",
+      "headline": "Democrats face choice on how hard to fight Iran war",
+      "meta": "Politics · today",
+      "url": "https://www.politico.com/news/2027/01/01/democrats-war-powers-cuba-iran-01232388"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
-      "meta": "Justice · The Intercept",
-      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
-    },
-    {
-      "id": 3,
-      "category": "betrayal",
-      "headline": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
-      "meta": "Criminal Justice · ProPublica",
-      "url": "https://www.propublica.org/article/death-penalty-future-florida-california"
+      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
+      "meta": "Education · today",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     }
   ]
 }
