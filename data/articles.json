@@ -1,37 +1,33 @@
 {
-  "updated": "2027-01-02T12:46:08.572Z",
+  "updated": "2027-01-02T15:45:27.562Z",
   "featured": {
     "category": "betrayal",
     "kicker": "Both parties fail again",
-    "headline": "Private School Network Created Its Own Accreditor, Unlocking Millions in Taxpayer Dollars",
-    "dek": "Regulatory capture and lack of bipartisan oversight allowed private schools to self-accredit and access public funding without proper accountability.",
-    "votes_r": null,
-    "votes_d": null,
-    "votes_yes": null,
-    "votes_no": null,
-    "source": "ProPublica"
+    "headline": "The Problem Solvers Caucus' new problem: proving it still matters",
+    "dek": "Bipartisan coalition struggles to demonstrate relevance as partisan divisions deepen.",
+    "source": "Politico"
   },
   "articles": [
     {
       "id": 1,
       "category": "betrayal",
-      "headline": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
-      "meta": "Politics · ProPublica",
-      "url": "https://www.propublica.org/article/death-penalty-future-florida-california"
+      "headline": "A Private School Network Created Its Own Accreditor. It's Now Unlocked Millions in Taxpayer Dollars.",
+      "meta": "Education · ProPublica",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies"
     },
     {
       "id": 2,
       "category": "betrayal",
-      "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
-      "meta": "Politics · The Intercept",
-      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
+      "headline": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
+      "meta": "Criminal Justice · ProPublica",
+      "url": "https://www.propublica.org/article/death-penalty-future-florida-california"
     },
     {
       "id": 3,
       "category": "betrayal",
-      "headline": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn't Feel Free.",
-      "meta": "Politics · ProPublica",
-      "url": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez"
+      "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
+      "meta": "Policing · The Intercept",
+      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
     }
   ]
 }
